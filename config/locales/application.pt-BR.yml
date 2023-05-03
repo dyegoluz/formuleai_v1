@@ -1,0 +1,8 @@
+pt-BR:
+  application:
+    name: "formule_ai"
+    loading: "Aguarde..."
+    breadcrumb:
+      root: "formule_ai"
+      new: "Cadastrar"
+      edit: "Editar"

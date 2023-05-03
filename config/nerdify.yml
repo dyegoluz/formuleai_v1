@@ -1,0 +1,25 @@
+nerdify:
+  controllers: 
+    admin:
+      position: 0
+    reports:
+      position: 2
+  layouts:
+    default:
+      brand: "brand.png"
+      navbar_class: "navbar-default"
+      btn_class:
+        default: "btn btn-default btn-labeled heading-btn legitRipple"
+        new: "btn btn-success btn-labeled heading-btn legitRipple"
+        edit: "btn btn-primary btn-labeled heading-btn legitRipple"
+        show: "btn btn-primary btn-labeled heading-btn legitRipple"
+        destroy: "btn btn-danger btn-labeled heading-btn legitRipple"
+        create: "btn btn-success btn-labeled heading-btn legitRipple"
+        update: "btn btn-success btn-labeled heading-btn legitRipple"
+        cancel: "btn cancel btn-default btn-labeled heading-btn legitRipple"
+    devise:
+      brand: "brand.png"
+      navbar_class: "navbar-default"
+      icon_class: ""
+      btn_class:
+        sign_in: "btn btn-success btn-block" 
