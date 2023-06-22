@@ -1,0 +1,23 @@
+:root {
+    --light: #ffffff;
+    --dark: #094C7B;
+
+    --gray: #F5F8FA;
+
+    --gray-dark: #E1E1E6;
+
+    --primary: #094C7B;
+    --secondary: #58DD3C;
+    --secondary-light: #FBFBFF;
+
+    --medium: #F5F8FA;
+
+    --info: #7281A1;
+
+    --new: #094C7B;
+
+    --success: #58DD3C;
+    --danger: #D51743;
+    --warning: #FFB736;
+
+}

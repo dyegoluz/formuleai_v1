@@ -1,0 +1,66 @@
+---
+pt-BR:
+  admin/settings/professions:
+    title: Profissões
+    white_screen:
+      title: Não encontramos Profissões.
+      help: Para adicionar uma nova Profissão, clique no botão "Nova Profissão" no
+        canto superior direito da tela. Se o botão não estiver disponível, verifique
+        se você tem permissão para registrar Profissão com o administrador do sistema.
+      icon: info
+    actions:
+      index: Profissões
+      show: "%{object_name}"
+      new: Nova Profissão
+      edit: Editar Profissão
+      destroy: Excluir Profissão
+    buttons:
+      new:
+        icon: fas fa-plus
+        name: Nova Profissão
+      create:
+        icon: fas fa-save
+        name: Salvar Profissão
+      edit:
+        icon: fas fa-edit
+        name: Editar
+      update:
+        icon: fas fa-save
+        name: Salvar Profissão
+      cancel:
+        icon: fas fa-ban
+        name: Cancelar
+      destroy:
+        icon: fas fa-trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir esta Profissão? Este processo é
+          irreversível. Para confirmar clique em "OK".
+      filter:
+        icon: fas fa-filter
+        name: Buscar
+      show:
+        icon: fas fa-info
+        name: Mostrar
+    alerts:
+      create: A profissão foi salva com sucesso
+      not_create: Não foi possível salvar a Profissão
+      update: A profissão foi salva com sucesso
+      not_update: Não foi possível salvar a Profissão
+      destroy: Profissão deletada
+      filters: Resultados da sua busca por Profissões
+    list:
+      options: Opções
+      name: Nome
+      user_count: Usuário(s) vinculado(s)
+    fieldsets:
+      proefssion: Profissão
+    fields:
+      name:
+        label: Nome
+        placeholder: Digite o nome
+    filters:
+      search:
+        placeholder: Pesquisar profissões
+  application:
+    breadcrumb:
+      professions: Profissões

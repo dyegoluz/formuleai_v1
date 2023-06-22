@@ -1,0 +1,77 @@
+---
+pt-BR:
+  admin/managers:
+    title: Administradores
+    white_screen:
+      title: Nenhum Administrador encontrado
+      help: Para cadastrar um novo administrador, clique no botão no canto superior direito da tela "Novo Usuário"
+      icon: info
+    actions:
+      index: Administradores
+      show: "%{object_name}"
+      new: Novo Administrador
+      edit: Editar
+      destroy: Excluir
+    buttons:
+      new:
+        icon: fas fa-plus
+        name: Novo Administrador
+      create:
+        icon: fas fa-save
+        name: Salvar Administrador
+      edit:
+        icon: fas fa-edit
+        name: Editar
+      update:
+        icon: fas fa-save
+        name: Salvar Administrador
+      cancel:
+        icon: fas fa-ban
+        name: Cancelar
+      destroy:
+        icon: fas fa-trash
+        name: Excluir
+        confirm: Tem certeza que deseja excluir esse cadastro? Clique em OK para confirmar
+      filter:
+        icon: fas fa-filter
+        name: Filtrar
+      show:
+        icon: fas fa-info
+        name: Mostrar
+    alerts:
+      create: Cadastro realizado com sucesso
+      not_create: Não foi possível realizar o cadastro
+      update: Cadastro atualizado com sucesso
+      not_update: Não foi possível realizar o cadastro
+      destroy: Cadastro excluído
+      filters: Resultado da sua pesquisa
+    list:
+      options: Opções
+      name: Administrador
+      publishing_company: Editora
+      invitation_sent_at_info: Data do convite
+      invitation_accepted_at_info: Data do aceite
+    fieldsets:
+      manager: Administrador
+    fields:
+      image:
+        label: Image
+        placeholder: Selecione a imagem
+      name:
+        label: Nome do usuário
+        placeholder: Nome do usuário
+      email:
+        label: E-mail
+        placeholder: E-mail
+      publishing_company_id:
+        label: Editora
+        placeholder: Selecione a editora
+    filters:
+      search:
+        placeholder: Pesquisar usuários
+      publishing_company_id:
+        label: Filtrar por Editora
+        placeholder: Filtrar por editora
+  application:
+    breadcrumb:
+      managers: Administradores

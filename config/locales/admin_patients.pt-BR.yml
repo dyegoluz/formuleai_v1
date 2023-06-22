@@ -1,0 +1,227 @@
+---
+pt-BR:
+  admin/patients:
+    title: Pacientes
+    white_screen:
+      title: Não encontramos Pacientes.
+      help: Para adicionar um novo paciente, clique no botão "Novo paciente" no canto
+        superior direito da tela. Se o botão não estiver disponível, verifique se
+        você tem permissão para registrar o paciente com o administrador do sistema.
+      icon: info
+    actions:
+      index: Pacientes
+      show: "%{object_name}"
+      new: Novo paciente
+      edit: Editar paciente
+      destroy: Excluir paciente
+    buttons:
+      new:
+        icon: fas fa-plus
+        name: Novo paciente
+      create:
+        icon: fas fa-save
+        name: Salvar paciente
+      edit:
+        icon: fas fa-edit
+        name: Editar
+      update:
+        icon: fas fa-save
+        name: Salvar paciente
+      cancel:
+        icon: fas fa-ban
+        name: Cancelar
+      destroy:
+        icon: fas fa-trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir este paciente? Este processo é
+          irreversível. Para confirmar clique em "OK".
+      filter:
+        icon: fas fa-filter
+        name: Buscar
+      show:
+        icon: fas fa-info
+        name: Histórico do paciente
+      show_patient:
+        icon: fas fa-eye
+        name: Ver paciente
+    alerts:
+      create: Paciente foi salvo com sucesso
+      not_create: Não foi possível salvar o paciente
+      update: Paciente foi salvo com sucesso
+      not_update: Não foi possível salvar o paciente
+      destroy: Paciente deletado
+      filters: Resultados da sua busca por Pacientes
+    list:
+      options: Opções
+      avatar_thumb: Foto
+      name: Nome
+      email: E-mail
+      phone: Telefone
+      cpf: CPF
+      avatar_thumb_url: Foto
+    fieldsets:
+      form: Formulário
+      patient: Paciente
+      address: Endereço
+      show: Informações do paciente
+      patient_info: Dados Cadastrais
+      services: Atendimentos
+      anamnesis: Anamneses
+      medical_records: Prontuários
+      prescriptions: Prescrições
+      documents: Documentos
+    fields:
+      avatar:
+        label: Imagens
+        placeholder: Selecione a imagem
+      name:
+        label: Nome
+        placeholder: Digite o nome
+      email:
+        label: E-mail
+        placeholder: Digite o e-mail
+      phone:
+        label: Telefone
+        placeholder: Digite o telefone
+      cpf:
+        label: CPF
+        placeholder: Digite o CPF
+      rg:
+        label: RG
+        placeholder: Digite o RG
+      birth_date:
+        label: Data de nascimento
+        placeholder: Digite a data de nascimento
+      civil_status:
+        label: Estado civil
+        placeholder: Digite o Estado civil
+      job:
+        label: Trabalho
+        placeholder: Digite o trabalho
+      zip_code:
+        label: CEP
+        placeholder: Digite o CEP
+      street:
+        label: Rua
+        placeholder: Digite a Rua
+      street_number:
+        label: Número
+        placeholder: Digite o número
+      state:
+        label: Estado
+        placeholder: Selecione o estado
+        prompt: Selecione o estado
+        options:
+          AC: E
+          AL: al
+          AP: Ap
+          AM: Sou
+          BA: Não
+          CE: Esse
+          ES: É
+          GO: Ir
+          MA: E
+          MT: Monte
+          MS: EM
+          MG: mg
+          PA: Bem
+          PB: Pb
+          PR: Pr
+          PE: Sobre
+          PI: pi
+          RJ: RJ
+          RN: Rn
+          RS: Rs
+          RO: Ro
+          RR: Rr
+          SC: sc
+          SP: SP
+          SE: Se
+          TO: Para
+          DF: Df
+      city:
+        label: Cidade
+        placeholder: Digite a cidade
+      neighborhood:
+        label: Bairro
+        placeholder: Digite o Bairro
+      complement:
+        label: Complemento
+        placeholder: Digite o Complemento
+    embeds:
+      services:
+        list:
+          id: ID
+          user_name: Profissional
+          status_name: Status
+          date: Data
+          hours: Horário
+          type_name: Tipo
+          options: Opções
+        white_screen:
+          title: Nenhum atendimento registrado
+          help: Agende atendimentos para esse paciente e eles ficarão armazenados para consulta posterior aqui.
+      anamnesis_reports:
+        white_screen:
+          title: Nenhum anamnese realizada
+          help: A medida que anmenses forem realizadas para este paciente em atendimentos, o histórico delas ficará disponível aqui.
+        list:
+          name: Formulário utilizado
+          created_at_info: Data
+          user_name: Realizado por
+          options: Opções
+      medical_records:
+        list:
+          name_safe: Informações
+          created_at_locale: Data
+          options: Opções
+        white_screen:
+          title: Nenhum prontuário adicionado
+          help: A medida que prontuários forem adicionados para este paciente em atendimentos, o histórico deles ficará disponível aqui.
+      prescriptions:
+        white_screen:
+          title: Nenhuma prescrição adicionada
+          help: A medida que prescrições forem adicionadas para este paciente em atendimentos, o histórico delas ficará disponível aqui.
+        list:
+          options: Opções
+          formula_info: Formula
+          formula_composition_info: Composição
+          formula_creation: Prescrito por
+          match_info: Resultado
+      documents:
+        white_screen:
+          title: Nenhum documento adicionado
+          help: Para gerar documentos relacionados a este paciente, clique no botão Adicionar abaixo
+      show:
+        tabs:
+          patient_info: Dados Cadastrais
+          services: Histórico de Atendimentos
+          anamnesis: Anamneses
+          medical_records: Prontuários
+          prescriptions: Prescrições
+          documents: Documentos
+    filters:
+      types:
+        table:
+          icon: fas fa-list
+          name: Lista
+        gallery:
+          icon: fas fa-table
+          name: Grid
+      order:
+        options:
+          all: Ordenação Padrão
+          sort_by_name: Por nome A-Z
+          sort_by_created: Por data de cadastro
+          sort_by_updated: Por data de atualização
+      search:
+        placeholder: Pesquisar pacientes
+      cpf:
+        label: CPF
+        placeholder: Digite o CPF
+      phone:
+        label: Telefone
+        placeholder: Digite o telefone
+  application:
+    breadcrumb:
+      patients: Pacientes

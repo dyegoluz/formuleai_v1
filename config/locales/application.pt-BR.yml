@@ -1,8 +1,12 @@
 pt-BR:
   application:
-    name: "formule_ai"
+    name: "Formule.AI"
+    title: "Formule.AI"
     loading: "Aguarde..."
+    cancel_filters: Cancelar
     breadcrumb:
-      root: "formule_ai"
+      root: "Formule.AI"
       new: "Cadastrar"
       edit: "Editar"
+      admin: Admin
+      settings: Configurações

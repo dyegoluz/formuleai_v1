@@ -1,6 +1,6 @@
 Rails.application.configure do
 	config.assets.compile = true
-	config.action_mailer.default_url_options = { host: 'formule_ai.socionerd.com.br' }
+	config.action_mailer.default_url_options = { host: 'formuleai.socionerd.com.br' }
   # Settings specified here will take precedence over those in config/application.rb.
 
   # Code is not reloaded between requests.

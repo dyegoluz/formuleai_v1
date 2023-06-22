@@ -1,0 +1,98 @@
+---
+pt-BR:
+  admin/settings/anamnesis_forms/questions:
+    title: Perguntas
+    white_screen:
+      title: Não encontramos Perguntas.
+      help: Para adicionar uma nova pergunta, clique no botão "Nova pergunta" no canto
+        superior direito da tela. Se o botão não estiver disponível, verifique se
+        você tem permissão para registrar a Pergunta com o administrador do sistema.
+      icon: info
+    actions:
+      index: Perguntas
+      show: "%{object_name}"
+      new: Nova pergunta
+      edit: Editar pergunta
+      destroy: Excluir pergunta
+    buttons:
+      new:
+        icon: fas fa-plus
+        name: Nova pergunta
+      create:
+        icon: fas fa-save
+        name: Salvar pergunta
+      edit:
+        icon: fas fa-edit
+        name: Editar
+      update:
+        icon: fas fa-save
+        name: Salvar pergunta
+      cancel:
+        icon: fas fa-ban
+        name: Cancelar
+      destroy:
+        icon: fas fa-trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir esta pergunta? Este processo é
+          irreversível. Para confirmar clique em "OK".
+      filter:
+        icon: fas fa-filter
+        name: Buscar
+      show:
+        icon: fas fa-info
+        name: Mostrar
+    alerts:
+      create: A pergunta foi salva com sucesso
+      not_create: Não foi possível salvar a pergunta
+      update: A pergunta foi salva com sucesso
+      not_update: Não foi possível salvar a pergunta
+      destroy: Pergunta deletada
+      filters: Resultados da sua busca por Perguntas
+    list:
+      options: Opções
+      name: Nome
+      type: Tipo
+      description_text: Descrição
+      span_options: Opções de extensão
+    fieldsets:
+      question: Pergunta
+    fields:
+      type:
+        label: Tipo
+        placeholder: Selecione o tipo
+        prompt: Selecione o tipo
+        options:
+          short: Texto curto
+          long: Texto Longo
+          radio: Select de opções
+          check: Check de opções
+          boolean: Sim/Não
+      name:
+        label: Pergunta
+        placeholder: Digite a pergunta
+      description:
+        label: Descrição complementar
+        placeholder: Digite a descrição
+      obs?:
+        label: Observações?
+        placeholder: Incluir observações
+        prompt: Incluir observações
+        options:
+          'true': Sim
+          'false': Não
+      photos?:
+        label: Fotos?
+        placeholder: Incluir Fotos
+        prompt: Incluir Fotos
+        options:
+          'true': Sim
+          'false': Não
+      answer_ids:
+        label: Opções de resposta
+        placeholder: Digite as opções
+    filters:
+      search:
+        placeholder: Pesquisar perguntas
+  application:
+    breadcrumb:
+      questions: Perguntas

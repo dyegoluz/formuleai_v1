@@ -1,0 +1,79 @@
+---
+pt-BR:
+  admin/settings/documents:
+    title: Modelos de Documentos
+    white_screen:
+      title: Não encontramos Modelos de Documentos.
+      help: Para adicionar um novo documento, clique no botão "Novo Modelo" no
+        canto superior direito da tela. Se o botão não estiver disponível, verifique
+        se você tem permissão para registrar um modelo de documento com o administrador do sistema.
+      icon: info
+    actions:
+      index: Modelos de Documentos
+      show: "%{object_name}"
+      new: Novo Modelo
+      edit: Editar Modelo
+      destroy: Excluir Modelo
+    buttons:
+      new:
+        icon: fas fa-plus
+        name: Novo Modelo
+      create:
+        icon: fas fa-save
+        name: Salvar Modelo de Documento
+      edit:
+        icon: fas fa-edit
+        name: Editar Modelo
+      update:
+        icon: fas fa-save
+        name: Salvar Modelo de Documento
+      cancel:
+        icon: fas fa-ban
+        name: Cancelar
+      destroy:
+        icon: fas fa-trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir este modelo de documento? Este processo é
+          irreversível. Para confirmar clique em "OK".
+      filter:
+        icon: fas fa-filter
+        name: Buscar
+      show:
+        icon: fas fa-info
+        name: Mostrar
+    alerts:
+      create: O modelo de documento foi salvo com sucesso
+      not_create: Não foi possível salvar o Modelo de Documento
+      update: O modelo de documento foi salvo com sucesso
+      not_update: Não foi possível salvar o Modelo de Documento
+      destroy: Modelo de Documento deletado
+      filters: Resultados da sua pesquisa de Modelos de Documentos
+    list:
+      options: Opções
+      name: Nome
+      signature?: Incluir assinatura
+    fieldsets:
+      proefssion: Modelo de documento
+    fields:
+      name:
+        label: Nome do modelo
+        placeholder: Digite o nome
+      template:
+        label: Template do documento
+        placeholder: Selecione o template
+      html:
+        label: Corpo do documento
+        placeholder: Digite o corpo do documento
+      signature?:
+        label: Incluir Assinatura?
+        placeholder: Sim
+        prompt: Sim
+        options:
+          'true': Sim
+          'false': Não
+    filters:
+      search:
+        placeholder: Procurar Modelos de Documentos
+  application:
+    breadcrumb:
+      documents: Modelos de Documentos

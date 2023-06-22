@@ -1,0 +1,120 @@
+/*
+ * This is a manifest file that'll be compiled into application.css, which will include all the files
+ * listed below.
+ *
+ * Any CSS and SCSS file within this directory, lib/assets/stylesheets, or any plugin's
+ * vendor/assets/stylesheets directory can be referenced here using a relative path.
+ *
+ * You're free to add application-wide styles to this file and they'll appear at the bottom of the
+ * compiled file so the styles you add here take precedence over styles defined in any other CSS/SCSS
+ * files in this directory. Styles in this file should be added after the last require_* statement.
+ * It is generally better to create a new file per style scope.
+ *
+ *= require ./simple-sidebar
+ *= require ./login.css
+ *= require ./payment
+ *= require ./color
+ *= require ./style.css
+ *= require ./fonts.css
+ *= require_self
+ */
+
+ .fa, .fas {
+     font-size: 18px;
+ }
+
+ .menu {
+    a {
+    
+        .menu-icon {
+            display: block;
+        }
+        .menu-icon.active {
+            display: none;
+        }
+    }
+
+    a.active {
+    
+        .menu-icon {
+            display: none;
+        }
+        .menu-icon.active {
+            display: block;
+        }
+    }
+ }
+
+
+ .page-title {
+     h4 {
+        font-size: 26px;
+        color: var(--primary);
+     }
+
+     .breadcrumb {
+         margin-left: 0px !important;
+
+         li a {
+             color: var(--info);
+             font-size: 12px;
+             font-weight: 300 !important;
+         }
+
+         li:last-child a {
+             color: var(--primary);
+         }
+     }
+ }
+
+
+ .panel {
+     border-radius: 10px !important;
+ }
+
+
+ h5.panel-title {
+     font-size: 20px !important;
+     color: var(--dark) !important;
+ }
+
+ label {
+     font-size: 14px !important;
+     font-weight: 400 !important;
+     color: var(--dark) !important;
+ }
+
+ input, select {
+    font-size: 14px !important;
+    font-weight: 400 !important;
+ }
+
+ .nested_fields {
+    .media {
+        margin: 0px !important;
+    }
+ }
+
+ .bg-light {
+     background-color: #fff !important;
+ }
+
+ html,body {
+    background-color: var(--gray);
+ }
+
+ .bg-success {
+    background-color: var(--success) !important;
+ }
+
+ .text-success {
+    color: var(--success) !important;
+ }
+
+ .list-calendar {
+    background-color: var(--light);
+ }
+
+ .note-btn .btn {
+    padding: 8px !important;
+ }

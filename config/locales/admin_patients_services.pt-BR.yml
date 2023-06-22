@@ -1,0 +1,146 @@
+---
+pt-BR:
+  admin/patients/services:
+    title: Serviços
+    white_screen:
+      title: Não encontramos Serviços.
+      help: Para adicionar um novo Serviço, clique no botão "Novo Serviço" no canto
+        superior direito da tela. Se o botão não estiver disponível, verifique se
+        você tem permissão para registrar o Serviço com o administrador do sistema.
+      icon: info
+    actions:
+      index: Serviços
+      show: "%{object_name}"
+      new: Novo serviço
+      edit: Editar Serviço
+      destroy: Excluir serviço
+    buttons:
+      new:
+        icon: plus
+        name: Novo serviço
+      create:
+        icon: floppy-o
+        name: Salvar serviço
+      edit:
+        icon: edit
+        name: Editar
+      update:
+        icon: floppy-o
+        name: Salvar serviço
+      cancel:
+        icon: ban
+        name: Cancelar
+      destroy:
+        icon: trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir este serviço? Este processo é irreversível.
+          Para confirmar clique em "OK".
+      filter:
+        icon: filter
+        name: Buscar
+      show:
+        icon: info
+        name: Mostrar
+    alerts:
+      create: O serviço foi salvo com sucesso
+      not_create: Não foi possível salvar o Serviço
+      update: O serviço foi salvo com sucesso
+      not_update: Não foi possível salvar o Serviço
+      destroy: Serviço excluído
+      filters: Resultados da sua busca por Serviços
+    list:
+      options: Opções
+      id: Eu ia
+      patient: Paciente
+      user: Do utilizador
+      status: Status
+      date: Data
+      hours: Horas
+      full_name: Nome completo
+      all_day: Dia todo
+      status_class_bg: classe de status bg
+      click_action: clique em ação
+    fieldsets:
+      form: Forma
+      service: Serviço
+      show: Mostrar
+      patient: Paciente
+      anamnesis: Anamnese
+      medical_records: Registros médicos
+      ai_suggestions: Tem sugestões
+      prescriptions: Prescrições
+      documents: Documentos
+    fields:
+      account_id:
+        label: Conta
+        placeholder: Digite a conta
+      user_id:
+        label: Do utilizador
+        placeholder: Digite o usuário
+      patient_id:
+        label: Paciente
+        placeholder: Digite o paciente
+      date:
+        label: Data
+        placeholder: Digite a Data
+      hours:
+        label: Horas
+        placeholder: Selecione as horas
+        prompt: Selecione as horas
+        options:
+          '00:00': '00:00'
+          '01:00': '01:00'
+          '02:00': '02:00'
+          '03:00': '03:00'
+          '04:00': '04:00'
+          '05:00': '05:00'
+          '06:00': '06:00'
+          '07:00': '07:00'
+          '08:00': '08:00'
+          '09:00': '09:00'
+          '10:00': '10:00'
+          '11:00': '11:00'
+          '12:00': '12:00'
+          '13:00': '13:00'
+          '14:00': '14:00'
+          '15:00': '15:00'
+          '16:00': '16:00'
+          '17:00': '17:00'
+          '18:00': '18:00'
+          '19:00': '19:00'
+          '20:00': '20:00'
+          '21:00': '21:00'
+          '22:00': '22:00'
+          '23:00': '23:00'
+          '23:59': '23:59'
+      status:
+        label: Status
+        placeholder: Selecione o estado
+        prompt: Selecione o estado
+        options:
+          schedule: Agendar
+          done: Feito
+      price:
+        label: Preço
+        placeholder: Digite o preço
+      obs:
+        label: Obs
+        placeholder: Digite o Obs
+      add_medical_records:
+        label: Adicionar registros médicos
+        placeholder: Digite Adicionar registros médicos
+    filters:
+      account_id:
+        label: Conta
+        placeholder: Digite a conta
+      user_id:
+        label: Do utilizador
+        placeholder: Digite o usuário
+      patient_id:
+        label: Paciente
+        placeholder: Digite o paciente
+      search:
+        placeholder: Pesquisar serviços
+  application:
+    breadcrumb:
+      services: Serviços

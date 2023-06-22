@@ -1,0 +1,65 @@
+---
+pt-BR:
+  admin/settings/medications:
+    title: Medicamentos
+    white_screen:
+      title: Não encontramos Medicamentos.
+      help: Para adicionar um novo Medicamento, clique no botão "Novo Medicamento"
+        no canto superior direito da tela. Se o botão não estiver disponível, verifique
+        se você tem permissão para registrar Medicação com o administrador do sistema.
+      icon: info
+    actions:
+      index: Medicamentos
+      show: "%{object_name}"
+      new: Nova medicação
+      edit: Editar Medicação
+      destroy: Excluir Medicação
+    buttons:
+      new:
+        icon: fas fa-plus
+        name: Nova medicação
+      create:
+        icon: fas fa-save
+        name: Salvar Medicação
+      edit:
+        icon: fas fa-edit
+        name: Editar
+      update:
+        icon: fas fa-save
+        name: Salvar Medicação
+      cancel:
+        icon: fas fa-ban
+        name: Cancelar
+      destroy:
+        icon: fas fa-trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir este Medicamento? Este processo
+          é irreversível. Para confirmar clique em "OK".
+      filter:
+        icon: fas fa-filter
+        name: Buscar
+      show:
+        icon: fas fa-info
+        name: Mostrar
+    alerts:
+      create: A medicação foi salva com sucesso
+      not_create: Não foi possível guardar o Medicamento
+      update: A medicação foi salva com sucesso
+      not_update: Não foi possível guardar o Medicamento
+      destroy: Medicação deletada
+      filters: Resultados da sua busca por Medicamentos
+    list:
+      options: Opções
+      name: Medicamento
+    fieldsets:
+      medication: Medicamento
+    fields:
+      name:
+        label: Nome
+        placeholder: Digite o nome
+    filters:
+      search:
+        placeholder: Pesquisar medicamentos
+  application:
+    breadcrumb:
+      medications: Medicamentos

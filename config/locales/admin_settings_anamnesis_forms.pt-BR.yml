@@ -1,0 +1,127 @@
+---
+pt-BR:
+  admin/settings/anamnesis_forms:
+    title: Formulários de Anamnese
+    white_screen:
+      title: Não encontramos Formulários de Anamnese.
+      help: Para adicionar um novo formulário de Anamnese, clique no botão "Novo formulário" no canto superior direito da tela. Se o botão não estiver disponível,
+        verifique se você tem permissão para registrar um formulário de Anamnese com
+        o administrador do sistema.
+      icon: info
+    actions:
+      index: Formulários de Anamnese
+      show: "%{object_name}"
+      new: Novo formulário
+      edit: Editar formulário
+      destroy: Excluir formulário
+    buttons:
+      new:
+        icon: fas fa-plus
+        name: Novo formulário
+      create:
+        icon: fas fa-save
+        name: Salvar formulário
+      edit:
+        icon: fas fa-edit
+        name: Editar
+      update:
+        icon: fas fa-save
+        name: Salvar formulário
+      cancel:
+        icon: fas fa-ban
+        name: Cancelar
+      destroy:
+        icon: fas fa-trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir este formulário de anamnese? Este
+          processo é irreversível. Para confirmar clique em "OK".
+      filter:
+        icon: fas fa-filter
+        name: Buscar
+      show:
+        icon: fas fa-info
+        name: Mostrar
+    alerts:
+      create: O formulário de anamnese foi salvo com sucesso
+      not_create: Não foi possível salvar o formulário de Anamnese
+      update: O formulário de anamnese foi salvo com sucesso
+      not_update: Não foi possível salvar o formulário de Anamnese
+      destroy: Formulário de anamnese deletado
+      filters: Resultados da sua pesquisa por formulários de anamnese
+    list:
+      options: Opções
+      name: Nome do formulário
+      questions_count: Perguntas
+      answers_count: Respostas
+    fieldsets:
+      anamnesis_form: Formulário de anamnese
+      questions: Perguntas
+    fields:
+      name:
+        label: Nome do formulário
+        placeholder: Digite o nome
+      description:
+        label: Descrição
+        placeholder: Digite a descrição
+      add_question:
+        label: Adicionar pergunta
+        placeholder: Adicionar pergunta
+    filters:
+      search:
+        placeholder: Pesquisar formulários de anamnese
+    embeds:
+      questions:
+        white_screen:
+          title: Nenhuma pergunta adicionada
+          help: Para incluir perguntas neste formulário, clique no link abaixo "Adicionar Pergunta".
+        list:
+          name: Pergunta
+          type_name: Tipo
+          description_text: Descrição
+          span_options: Opções de resposta
+          options: Opções
+        fieldsets:
+          question: Pergunta
+        fields:
+          type:
+            label: Tipo
+            placeholder: Selecione o tipo
+            prompt: Selecione o tipo
+            options:
+              short: Texto curto
+              long: Texto Longo
+              radio: Select de opções
+              check: Check de opções
+              boolean: Sim/Não
+          name:
+            label: Pergunta
+            placeholder: Digite a pergunta
+          description:
+            label: Descrição complementar
+            placeholder: Digite a descrição
+          obs?:
+            label: Observações?
+            placeholder: Incluir observações
+            prompt: Incluir observações
+            options:
+              'true': Sim
+              'false': Não
+          photos?:
+            label: Fotos?
+            placeholder: Incluir Fotos
+            prompt: Incluir Fotos
+            options:
+              'true': Sim
+              'false': Não
+          options:
+            label: Opções de resposta
+            placeholder: Digite as opções
+        add:
+          icon: fas fa-plus
+          name: Adicionar
+        remove:
+          icon: fas fa-times
+          name: Remover
+  application:
+    breadcrumb:
+      anamnesis_forms: Formulários de anamnese

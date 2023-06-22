@@ -190,11 +190,11 @@ production:
     default:
       # Defines the name of the default database that Mongoid can connect to.
       # (required).
-      database: ''
+      database: formule_ai
       # Provides the hosts the default client can connect to. Must be an array
       # of host:port pairs. (required)
       hosts:
-        - ''
+        - dokku-mongo-formule-ai:27017
       options:
         # Change the default write concern. (default = { w: 1 })
         # write:
@@ -207,10 +207,10 @@ production:
         #   mode: :secondary_preferred
 
         # The name of the user for authentication.
-        user: ''
+        user: formule_ai
 
         # The password of the user for authentication.
-        password: ''
+        password: 444e720abcacff5b613ea2336f056bd3
 
         # The user's database roles.
         # roles:

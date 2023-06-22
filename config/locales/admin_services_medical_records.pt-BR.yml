@@ -1,0 +1,67 @@
+---
+pt-BR:
+  admin/services/medical_records:
+    title: Prontuários
+    white_screen:
+      title: Não encontramos prontuários médicos.
+      help: Para adicionar um novo prontuário, clique no botão "Novo prontuário" no
+        canto superior direito da tela. Se o botão não estiver disponível, verifique
+        se você tem permissão para registrar o prontuário médico com o administrador
+        do sistema.
+      icon: info
+    actions:
+      index: Prontuários
+      show: "%{object_name}"
+      new: Novo Prontuário
+      edit: Editar Prontuário
+      destroy: Excluir registro médico
+    buttons:
+      new:
+        icon: plus
+        name: Novo Prontuário
+      create:
+        icon: floppy-o
+        name: Salvar Prontuário
+      edit:
+        icon: edit
+        name: Editar
+      update:
+        icon: floppy-o
+        name: Salvar Prontuário
+      cancel:
+        icon: ban
+        name: Cancelar
+      destroy:
+        icon: trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir este Prontuário? Este processo
+          é irreversível. Para confirmar clique em "OK".
+      filter:
+        icon: filter
+        name: Buscar
+      show:
+        icon: info
+        name: Mostrar
+    alerts:
+      create: O prontuário médico foi salvo com sucesso
+      not_create: Não foi possível salvar o prontuário
+      update: O prontuário médico foi salvo com sucesso
+      not_update: Não foi possível salvar o prontuário
+      destroy: Registro médico deletado
+      filters: Resultados da sua busca por registros médicos
+    list:
+      options: Opções
+      name_safe: Nome seguro
+      created_at_locale: Criado no local
+    fieldsets:
+      medication: Medicamento
+    fields:
+      name:
+        label: Nome
+        placeholder: Digite o nome
+    filters:
+      search:
+        placeholder: Pesquisar registros médicos
+  application:
+    breadcrumb:
+      medical_records: Registros médicos

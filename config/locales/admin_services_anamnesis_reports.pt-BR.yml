@@ -1,0 +1,70 @@
+---
+pt-BR:
+  admin/services/anamnesis_reports:
+    title: relatórios de anamnese
+    white_screen:
+      title: Não encontramos laudos de Anamnese.
+      help: Para adicionar um novo laudo de Anamnese, clique no botão "Novo laudo
+        de Anamnese" no canto superior direito da tela. Se o botão não estiver disponível,
+        verifique se você tem permissão para registrar o relatório de Anamnese com
+        o administrador do sistema.
+      icon: info
+    actions:
+      index: relatórios de anamnese
+      show: "%{object_name}"
+      new: Anamnese
+      edit: Editar relatório de anamnese
+      destroy: Excluir relatório de anamnese
+    buttons:
+      new:
+        icon: plus
+        name: Anamnese
+      create:
+        icon: fas fa-save
+        name: Salvar
+      edit:
+        icon: edit
+        name: Editar
+      update:
+        icon: floppy-o
+        name: Salvar relatório de anamnese
+      cancel:
+        icon: fas fa-ban
+        name: Cancelar
+      destroy:
+        icon: trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir este relatório de anamnese? Este
+          processo é irreversível. Para confirmar clique em "OK".
+      filter:
+        icon: filter
+        name: Buscar
+      show:
+        icon: info
+        name: Mostrar
+    alerts:
+      create: O relatório de anamnese foi salvo com sucesso
+      not_create: Não foi possível salvar o relatório de Anamnese
+      update: O relatório de anamnese foi salvo com sucesso
+      not_update: Não foi possível salvar o relatório de Anamnese
+      destroy: Relatório de anamnese deletado
+      filters: Resultados da sua busca por relatórios de Anamnese
+    list:
+      options: Opções
+      name: Nome
+    fieldsets:
+      anamnesis_report: Formulário
+      anamnesis_questions: Questionário
+    fields:
+      anamnesis_form_id:
+        label: Selecione o modelo
+        placeholder: Selecione o modelo
+      anamnesis_questions:
+        label: Questionário
+        placeholder: Digite as perguntas de anamnese
+    filters:
+      search:
+        placeholder: Pesquisar relatórios de anamnese
+  application:
+    breadcrumb:
+      anamnesis_reports: relatórios de anamnese

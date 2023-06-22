@@ -1,0 +1,57 @@
+---
+pt-BR:
+  admin/dashboards:
+    title: Painéis
+    white_screen:
+      title: Não encontramos Painéis.
+      help: Para adicionar um novo Dashboard, clique no botão "Novo Dashboard" no
+        canto superior direito da tela. Se o botão não estiver disponível, verifique
+        se você tem permissão para registrar o Dashboard com o administrador do sistema.
+      icon: info
+    actions:
+      index: Painéis
+      show: "%{object_name}"
+      new: Novo Painel
+      edit: Editar painel
+      destroy: Excluir painel
+    buttons:
+      new:
+        icon: plus
+        name: Novo Painel
+      create:
+        icon: floppy-o
+        name: Salvar Painel
+      edit:
+        icon: edit
+        name: Editar
+      update:
+        icon: floppy-o
+        name: Salvar Painel
+      cancel:
+        icon: ban
+        name: Cancelar
+      destroy:
+        icon: trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir este Painel? Este processo é irreversível.
+          Para confirmar clique em "OK".
+      filter:
+        icon: filter
+        name: Buscar
+    alerts:
+      create: O painel foi salvo com sucesso
+      not_create: Não foi possível salvar o Dashboard
+      update: O painel foi salvo com sucesso
+      not_update: Não foi possível salvar o Dashboard
+      destroy: Painel deletado
+      filters: Resultados da sua busca por Dashboards
+    list:
+      options: Opções
+    fieldsets: {}
+    fields: {}
+    filters:
+      search:
+        placeholder: Pesquisar painéis
+  application:
+    breadcrumb:
+      dashboards: Painéis

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title><%=t "application.name" %></title>
+    <%= theme :material %>
+	<%= stylesheet_link_tag "application" %>
+    <%= csrf_meta_tags %>
+		
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap" rel="stylesheet">
+		
+    <style>
+    :root {
+    --light: #ffffff;
+    --dark: #094C7B;
+
+    --gray: #F3F2F7;
+
+    --gray-dark: #E1E1E6;
+
+    --primary: #094C7B;
+    --secondary: #58DD3C;
+    --secondary-light: #FBFBFF;
+
+    --medium: #F6F6FF;
+
+    --info: #7281A1;
+
+    --new: #094C7B;
+
+    --success: #58DD3C;
+    --danger: #D51743;
+    --warning: #FFB736;
+
+}
+
+        #error_explanation h2 {
+            font-size: 16px;
+            margin: 0px;
+            padding: 0px;
+        }
+        
+        #error_explanation ul {
+            list-style: none;
+            margin: 0px;
+            padding: 0px;
+        }
+        
+        #error_explanation li {
+            margin: 0px;
+            padding: 0px;
+        }
+        
+        .navbar-header {
+            width: 100%;
+            margin: 0px;
+        }
+        
+        .navbar-brand {
+            padding: 0px;
+            width: 100%;
+            text-align: center;
+        }
+        
+        .navbar-brand img {
+            display: inline-block;
+            padding: 10px 0px 0px 0px;
+            height: 40px;
+        }
+        .icon-object {
+            margin-top: 50px;
+        }
+        .icon-object i {
+            font-size: 48px;
+            width: auto;
+            height: auto;
+            font-weight: bold;
+        }
+
+
+
+
+        .brand-login {
+            width: 264px;
+            height: auto;
+        }
+
+        .illustration-login {
+            width: 594px;
+            height: auto;
+        }
+
+        .login-form, .login-info, .login-wrapper {
+            height: 100%;
+        }
+        
+        body, html {
+            height: 100%;
+            background: #fff;
+        }
+
+        .login-info-container {
+            max-width: 600px;
+        }
+        
+        .form-container {
+            width: 420px;
+        }
+    </style>
+  </head>
+
+  <body class="login-container pace-done">
+    <div class="login-wrapper d-flex justify-content-center align-items-center">
+        <div class="login-info d-flex flex-column flex-fill align-items-center justify-content-center">
+
+            <div class="login-info-container">
+                <%= image_tag 'brand.png', class: "brand-login my-5 py-5" %>
+            </div>
+        </div>
+
+        <div class="login-form bg-primary d-flex flex-fill flex-column align-items-center justify-content-center p-5">
+            <div class="form-container">
+                <%= yield %>
+            </div>
+        </div>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,104 @@
+---
+pt-BR:
+  admin/accounts/users:
+    title: Usuários
+    white_screen:
+      title: Não encontramos usuários.
+      help: Para adicionar um novo usuário, clique no botão "Novo usuário" no canto
+        superior direito da tela. Se o botão não estiver disponível, verifique se
+        você tem permissão para registrar o usuário com o administrador do sistema.
+      icon: info
+    actions:
+      index: Usuários
+      show: "%{object_name}"
+      new: Novo usuário
+      edit: Editar usuário
+      destroy: Excluir usuário
+    buttons:
+      new:
+        icon: fas fa-plus
+        name: Novo usuário
+      create:
+        icon: fas fa-save
+        name: Salvar usuário
+      edit:
+        icon: fas fa-edit
+        name: Editar
+      update:
+        icon: fas fa-save
+        name: Salvar usuário
+      cancel:
+        icon: fas fa-ban
+        name: Cancelar
+      destroy:
+        icon: fas fa-trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir este usuário? Este processo é irreversível.
+          Para confirmar clique em "OK".
+      filter:
+        icon: fas fa-filter
+        name: Buscar
+      show:
+        icon: fas fa-info
+        name: Mostrar
+    alerts:
+      create: O usuário foi salvo com sucesso
+      not_create: Não foi possível salvar o usuário
+      update: O usuário foi salvo com sucesso
+      not_update: Não foi possível salvar o usuário
+      destroy: Usuário deletado
+      filters: Resultados da sua busca por Usuários
+    list:
+      options: Opções
+      name: Nome
+      profile: Perfil
+      profession: Profissão
+      admin: Permissão de admin
+      invitation_sent_at_info: Convite enviado em
+      invitation_accepted_at_info: Convite aceito em
+    fieldsets:
+      user: Dados do usuário
+      profile_settings: Configurações de perfil
+    fields:
+      image:
+        label: Imagem
+        placeholder: Selecione a imagem
+      name:
+        label: Nome
+        placeholder: Digite o nome
+      email:
+        label: E-mail
+        placeholder: Digite o e-mail
+      phone:
+        label: Telefone
+        placeholder: Digite o telefone
+      cpf:
+        label: CPF
+        placeholder: Digite o CPF
+      rg:
+        label: RG
+        placeholder: Digite o RG
+      profile:
+        label: Perfil
+        placeholder: Selecione o perfil
+        prompt: Selecione o perfil
+        options:
+          medical: Profissional da Área Médica
+          secretary: Secretário(a)
+          financial: Financeiro(a)
+      profession_id:
+        label: Profissão
+        placeholder: Selecione a Profissão
+      admin?:
+        label: Permissão de admin
+        placeholder: Admin da conta
+        prompt: Admin da conta
+        options:
+          'true': Sim
+          'false': Não
+    filters:
+      search:
+        placeholder: Pesquisar usuários
+  application:
+    breadcrumb:
+      users: Usuários

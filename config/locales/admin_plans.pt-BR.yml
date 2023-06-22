@@ -1,0 +1,77 @@
+---
+pt-BR:
+  admin/plans:
+    title: Planos
+    white_screen:
+      title: Não encontramos Planos.
+      help: Para adicionar um novo Plano, clique no botão "Novo Plano" no canto superior
+        direito da tela. Se o botão não estiver disponível, verifique se você tem
+        permissão para registrar o plano com o administrador do sistema.
+      icon: info
+    actions:
+      index: Planos
+      show: "%{object_name}"
+      new: Novo plano
+      edit: Editar plano
+      destroy: Excluir plano
+    buttons:
+      new:
+        icon: fas fa-plus
+        name: Novo plano
+      create:
+        icon: fas fa-save
+        name: Salvar plano
+      edit:
+        icon: fas fa-edit
+        name: Editar
+      update:
+        icon: fas fa-save
+        name: Salvar plano
+      cancel:
+        icon: fas fa-ban
+        name: Cancelar
+      destroy:
+        icon: fas fa-trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir este Plano? Este processo é irreversível.
+          Para confirmar clique em "OK".
+      filter:
+        icon: fas fa-filter
+        name: Buscar
+      show:
+        icon: fas fa-info
+        name: Mostrar
+    alerts:
+      create: O plano foi salvo com sucesso
+      not_create: Não foi possível salvar o Plano
+      update: O plano foi salvo com sucesso
+      not_update: Não foi possível salvar o Plano
+      destroy: Plano deletado
+      filters: Resultados da sua busca por Planos
+    list:
+      options: Opções
+      name: Nome
+      price: Valor mensal (R$)
+      account_count: Contas
+    fieldsets:
+      plan: Plano
+      limitations: Limitações
+    fields:
+      name:
+        label: Nome
+        placeholder: Digite o nome
+      description:
+        label: Descrição
+        placeholder: Digite a descrição
+      price:
+        label: Valor mensal (R$)
+        placeholder: Digite o preço
+      users:
+        label: Limite de Usuários
+        placeholder: Digite os número máximo de usuários
+    filters:
+      search:
+        placeholder: Pesquisar planos
+  application:
+    breadcrumb:
+      plans: Planos

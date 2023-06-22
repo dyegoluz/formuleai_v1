@@ -1,0 +1,12 @@
+:root {
+    --primary: #41cbb3;
+    --secondary: #22627c;
+
+    --light: #fcfcfc;
+    --dark: #323232;
+
+    --success: #95dca6;
+    --danger: #ea7781;
+    --warning: #f8e091;
+    --info: #92d0dc;
+}

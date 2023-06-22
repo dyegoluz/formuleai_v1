@@ -1,0 +1,72 @@
+---
+pt-BR:
+  admin/settings/protocols:
+    title: Protocolos
+    white_screen:
+      title: Não encontramos Protocolos.
+      help: Para adicionar um novo protocolo, clique no botão "Novo protocolo" no
+        canto superior direito da tela. Se o botão não estiver disponível, verifique
+        se você tem permissão para registrar o protocolo com o administrador do sistema.
+      icon: info
+    actions:
+      index: Protocolos
+      show: "%{object_name}"
+      new: Novo protocolo
+      edit: Editar protocolo
+      destroy: Excluir protocolo
+    buttons:
+      new:
+        icon: fas fa-plus
+        name: Novo protocolo
+      create:
+        icon: fas fa-save
+        name: Salvar protocolo
+      edit:
+        icon: fas fa-edit
+        name: Editar
+      update:
+        icon: fas fa-savae
+        name: Salvar protocolo
+      cancel:
+        icon: fas fa-ban
+        name: Cancelar
+      destroy:
+        icon: fas fa-trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir este protocolo? Este processo é
+          irreversível. Para confirmar clique em "OK".
+      filter:
+        icon: fas fa-filter
+        name: Buscar
+      show:
+        icon: fas fa-info
+        name: Mostrar
+    alerts:
+      create: O protocolo foi salvo com sucesso
+      not_create: Não foi possível salvar o Protocolo
+      update: O protocolo foi salvo com sucesso
+      not_update: Não foi possível salvar o Protocolo
+      destroy: Protocolo deletado
+      filters: Resultados da sua busca por Protocolos
+    list:
+      options: Opções
+      name: Nome do protocolo
+      formula_names: Formulas
+    fieldsets:
+      protocol: Protocolo
+    fields:
+      name:
+        label: Nome
+        placeholder: Digite o nome
+      description:
+        label: Descrição
+        placeholder: Digite a descrição
+      formula_ids:
+        label: Fórmulas
+        placeholder: Selecione as Fórmulas
+    filters:
+      search:
+        placeholder: Pesquisar protocolos
+  application:
+    breadcrumb:
+      protocols: Protocolos

@@ -1,0 +1,65 @@
+<% @anamnesis_form.questions.each do |question|  %>
+    <div class='col-md-12 mb-2 mt-1'>
+        <label class="control-label" for="anamnesis_report_questions_<%= question.id %>"><%= question.name %></label>
+        <% if question.type == 'radio' %>
+            <select 
+                class="form-control select2 select-size-xs select2-hidden-accessible"
+                placeholder="<%= question.name %>"
+                name="anamnesis_report[questions][<%= question.id %>]"
+                id="anamnesis_report_questions_<%= question.id %>">
+
+                <% question.answers.each do |answer|%>
+                    <option value="">Selecione a resposta</option>
+                    <option value="<%= answer.id %>"><%= answer.name %></option>
+                <% end %>
+            </select>
+        <% end %>
+
+        <% if question.type == 'check' %>
+            <select 
+                class="form-control select2 select-size-xs select2-hidden-accessible"
+                multiple="true"
+                placeholder="<%= question.name %>"
+                name="anamnesis_report[questions][<%= question.id %>][]"
+                id="anamnesis_report_questions_<%= question.id %>">
+
+                <% question.answers.each do |answer|%>
+                    <option value="">Selecione a resposta</option>
+                    <option value="<%= answer.id %>"><%= answer.name %></option>
+                <% end %>
+            </select>
+        <% end %>
+
+        <% if question.type == 'short' %>
+            <input 
+                    type="text"
+                    class="form-control"
+                    placeholder="<%= question.name %>"
+                    name="anamnesis_report[questions][<%= question.id %>]"
+                    id="anamnesis_report_questions_<%= question.id %>"/>
+        <% end %>
+
+        <% if question.type == 'long' %>
+            <textarea 
+                    class="form-control"
+                    placeholder="<%= question.name %>"
+                    name="anamnesis_report[questions][<%= question.id %>]"
+                    id="anamnesis_report_questions_<%= question.id %>" rows="5"></textarea>
+        <% end %>
+
+        <% if question.type == 'boolean' %>
+            <select 
+                class="form-control select2 select-size-xs select2-hidden-accessible"
+                <%= 'multiple="true"'.html_safe if question.type == 'check' %>
+                placeholder="<%= question.name %>"
+                name="anamnesis_report[questions][<%= question.id %>]"
+                id="anamnesis_report_questions_<%= question.id %>">
+
+                <option value="">Selecione a resposta</option>
+                <option value="true">Sim</option>
+                <option value="false">Não</option>
+            </select>
+        <% end %>
+    </div>
+<% end %>
+

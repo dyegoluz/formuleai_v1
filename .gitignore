@@ -17,6 +17,10 @@
 /node_modules
 /yarn-error.log
 
+
+!/tmp/pids
+!/tmp/pids/*
+
 /public/assets
 .byebug_history
 

@@ -1,0 +1,51 @@
+<div id="form-questions">
+
+
+    <% object.questions.each do |key,value| %>
+    <% begin %>
+        <% question = Question.find(key) %>
+        <% case question.type  %>
+        <% when 'radio'%>
+            <p>
+                <b><%= question.name %></b><br/>
+                <% begin %>
+                <%= Answer.find(value).name %>
+                <% rescue %>
+                <% end %>
+            </p>
+        <% when 'check'%>
+            <p>
+                <b><%= question.name %></b><br/>
+                <ul class='mt-0'>
+                <% begin %>
+                <%= value.map{|v| "<li class='m-0 p-0'>#{Answer.find(v).name}</li>"}.join("").html_safe %>
+                <% rescue %>
+                <% end %>
+                </ul>
+            </p>
+        <% when 'radio'%>
+            <p>
+                <b><%= question.name %></b><br/>
+                <%= value.to_s == 'true' ? 'Sim' : 'Não' %>
+            </p>
+        <%  else %>
+            <p>
+                <b><%= question.name %></b><br/>
+                <%= value %>
+            </p>
+        <% end %>
+        <% rescue %>
+                <% end %>
+    <% end if params[:action] == 'show' %>
+
+</div>
+
+<script type='text/javascript'>
+    $('#anamnesis_report_anamnesis_form_id').on("change", function(e){
+        var _id = $(this).val();
+        $.get('/admin/services/<%= @service.id %>/anamnesis_reports_questions?anamnesis_form_id='+_id).done(function(response){
+            $('#form-questions').html(response);
+            pageLoad();
+        });
+    });
+</script>

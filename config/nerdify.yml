@@ -5,7 +5,23 @@ nerdify:
     reports:
       position: 2
   layouts:
-    default:
+    admin:
+      brand: "brand.png"
+      navbar_class: "navbar-default"
+      btn_class:
+        default: "btn btn-default btn-labeled heading-btn legitRipple"
+        new: "btn btn-success btn-labeled heading-btn legitRipple"
+        edit: "btn btn-primary btn-labeled heading-btn legitRipple"
+        show: "btn btn-primary btn-labeled heading-btn legitRipple"
+        destroy: "btn btn-danger btn-labeled heading-btn legitRipple"
+        create: "btn btn-success btn-labeled heading-btn legitRipple"
+        update: "btn btn-success btn-labeled heading-btn legitRipple"
+        prescribe: "btn btn-primary btn-labeled heading-btn legitRipple"
+        done: "btn btn-secondary btn-labeled heading-btn legitRipple"
+        show_patient: "btn btn-primary btn-labeled heading-btn legitRipple"
+        open_service: "btn btn-primary btn-labeled heading-btn legitRipple"
+        cancel: "btn cancel btn-default btn-labeled heading-btn legitRipple"
+    panel:
       brand: "brand.png"
       navbar_class: "navbar-default"
       btn_class:

@@ -1,0 +1,66 @@
+---
+pt-BR:
+  admin/settings/diagnostics:
+    title: Diagnóstico
+    white_screen:
+      title: Não encontramos Diagnóstico.
+      help: Para adicionar um novo diagnóstico, clique no botão "Novo diagnóstico"
+        no canto superior direito da tela. Se o botão não estiver disponível, verifique
+        se você tem permissão para registrar o diagnóstico com o administrador do
+        sistema.
+      icon: info
+    actions:
+      index: Diagnóstico
+      show: "%{object_name}"
+      new: Novo diagnóstico
+      edit: Editar diagnóstico
+      destroy: Excluir diagnóstico
+    buttons:
+      new:
+        icon: fas fa-plus
+        name: Novo diagnóstico
+      create:
+        icon: fas fa-save
+        name: Salvar diagnóstico
+      edit:
+        icon: fas fa-edit
+        name: Editar
+      update:
+        icon: fas fa-save
+        name: Salvar diagnóstico
+      cancel:
+        icon: fas fa-ban
+        name: Cancelar
+      destroy:
+        icon: fas fa-trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir este diagnóstico? Este processo
+          é irreversível. Para confirmar clique em "OK".
+      filter:
+        icon: fas fa-filter
+        name: Buscar
+      show:
+        icon: fas fa-info
+        name: Mostrar
+    alerts:
+      create: O diagnóstico foi salvo com sucesso
+      not_create: Não foi possível salvar o Diagnóstico
+      update: O diagnóstico foi salvo com sucesso
+      not_update: Não foi possível salvar o Diagnóstico
+      destroy: Diagnóstico deletado
+      filters: Resultados da sua busca por Diagnóstico
+    list:
+      options: Opções
+      name: Diagnóstico
+    fieldsets:
+      diagnostic: Diagnóstico
+    fields:
+      name:
+        label: Nome
+        placeholder: Digite o nome
+    filters:
+      search:
+        placeholder: Pesquisar por diagnóstico
+  application:
+    breadcrumb:
+      diagnostics: Diagnóstico

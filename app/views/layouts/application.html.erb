@@ -1,15 +1,482 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <title>FormuleAi</title>
-    <%= csrf_meta_tags %>
-    <%= csp_meta_tag %>
+    <head>
+        <title><%=t "application.title" %></title>
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        
+        
 
-    <%= stylesheet_link_tag    'application', media: 'all', 'data-turbolinks-track': 'reload' %>
-    <%= javascript_include_tag 'application', 'data-turbolinks-track': 'reload' %>
-  </head>
+        <%= theme :material %>
+        <%= stylesheet_link_tag "application"%>
+        <%= stylesheet_link_tag "admin"%>
+        <!-- JavaScripts -->
+		
+        <%= stylesheet_link_tag 'application' %>
+        <%= javascript_include_tag 'dropzone' %>
+        <%= javascript_include_tag 'application' %>
+        <%= javascript_include_tag 'admin' %>
+        
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 
-  <body>
-    <%= yield %>
-  </body>
+        <!--Font Awesome -->
+        <script src="https://kit.fontawesome.com/4d22d8e2f6.js" crossorigin="anonymous"></script>
+
+       
+        <%= csrf_meta_tags %>
+
+
+    </head>
+
+    <body>
+        <div id="bar-top">
+            <div class="sidebar-heading">
+                <!-- Logo mostrada em desktop -->
+                <a href="/" class="logo">
+                    <%= image_tag "brand.png" %>
+                </a>
+
+                <div class="flex-fill">
+                <!-- Filtros e buscas -->
+                <% if content_for?(:filters) || (model && model.nerdify.present? && model.nerdify.filters.present? && can?(:filters, model)) %>
+                    <% if content_for?(:filters) %>
+                        <%= yield :filters %>
+                    <% else %>
+                        <%= render "/nerdify/components/filters" %>
+                    <% end %>
+                <% end %>
+                </div>
+
+                <div class="right">
+                
+                    <div class="user-menu">
+                        <div class="dropdown">
+                            <button class="btn-link dropdown-toggle" href="#" role="button" id="dropdownMenuLink" data-toggle="dropdown" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true" aria-expanded="false">
+                                <%= image_tag current_user.image.url %>
+                                <span><%= current_user.name.to_s.split(" ").first %></span>
+                            </button>
+                            <div class="dropdown-menu dropdown-menu-right" aria-labelledby="dropdownMenuLink">
+                                <a href="/users/sign_out" class="dropdown-item exit">Sair</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="wrapper" class="">
+            
+
+            <!-- Começo da sidebar -->
+            <div class="bg-light" id="sidebar-wrapper">
+                <div class="menu">
+                    <div class="list-group list-group-flush">
+                        <a href="/dashboards" class="list-group-item list-group-item-action bg-light d-flex align-items-center <%= 'active' if params[:controller] == 'dashboards' %>">
+                            <div class="right">
+                                <%= image_tag 'home-icon.png', class: 'menu-icon' %>
+                                <%= image_tag 'home-icon-active.png', class: 'menu-icon active' %>
+                                <span>Painel</span>
+                            </div>
+                        </a>
+
+                        <a href="/authors" class="list-group-item list-group-item-action bg-light d-flex align-items-center <%= 'active' if params[:controller] == 'authors' %>">
+                            <div class="right">
+                                <%= image_tag 'authors-icon.png', class: 'menu-icon' %>
+                                <%= image_tag 'authors-icon-active.png', class: 'menu-icon active' %>
+                                <span>Autores</span>
+                            </div>
+                        </a>
+
+                        <a href="/books" class="list-group-item list-group-item-action bg-light d-flex align-items-center <%= 'active' if params[:controller] == 'books' %>">
+                            <div class="right">
+                                <%= image_tag 'books-icon.png', class: 'menu-icon' %>
+                                <%= image_tag 'books-icon-active.png', class: 'menu-icon active' %>
+                                <span>Títulos</span>
+                            </div>
+                        </a>
+
+                        <a href="/partners" class="list-group-item list-group-item-action bg-light d-flex align-items-center <%= 'active' if params[:controller] == 'partners' %>">
+                            <div class="right">
+                                <%= image_tag 'partners-icon.png', class: 'menu-icon' %>
+                                <%= image_tag 'partners-icon-active.png', class: 'menu-icon active' %>
+                                <span>Parceiros</span>
+                            </div>
+                        </a>
+
+                        <a href="#stockMenu" data-toggle="collapse" aria-expanded="false" class="list-group-item list-group-item-action bg-light d-flex align-items-center dropdown-toggle <%= 'active' if params[:controller] == 'stocks' || params[:controller] == 'stock_transactions' %>">
+                            <div class="right">
+                                <%= image_tag 'stocks-icon.png', class: 'menu-icon' %>
+                                <%= image_tag 'stocks-icon-active.png', class: 'menu-icon active' %>
+                                <span>Estoque</span>
+                            </div>
+                            <div class="direction-up direction-icon"></div>
+                        </a>
+                        <ul class="collapse list-unstyled submenu" id="stockMenu">
+                            <li>
+                                <a href="/stocks">Unidades</a>
+                            </li>
+                            <li>
+                                <a href="/stock_transactions">Movimentações</a>
+                            </li>
+                        </ul>
+
+                        <a href="/sales" class="list-group-item list-group-item-action bg-light d-flex align-items-center <%= 'active' if params[:controller] == 'sales' %>">
+                            <div class="right">
+                                <%= image_tag 'sales-icon.png', class: 'menu-icon' %>
+                                <%= image_tag 'sales-icon-active.png', class: 'menu-icon active' %>
+                                <span>Vendas</span>
+                            </div>
+                        </a>
+
+                        <a href="#paymentsMenu" data-toggle="collapse" aria-expanded="false" class="list-group-item list-group-item-action bg-light d-flex align-items-center dropdown-toggle <%= 'active' if params[:controller] == 'payments' || params[:controller] == 'balance/authors' %>">
+                            <div class="right">
+                                <%= image_tag 'payments-icon.png', class: 'menu-icon' %>
+                                <%= image_tag 'payments-icon-active.png', class: 'menu-icon active' %>
+                                <span>Acertos</span>
+                            </div>
+                        </a>
+                        <ul class="collapse list-unstyled submenu" id="paymentsMenu">
+                            <li>
+                                <a href="/payments">Histórico de acertos</a>
+                            </li>
+                            <li>
+                                <a href="/balance/authors">Saldo de autores</a>
+                            </li>
+                        </ul>
+
+                        
+                    </div>
+                </div>
+
+                <div class="list-group list-group-flush fixed-menu">
+                    <a href="#configMenu" data-toggle="collapse" aria-expanded="false" class="list-group-item list-group-item-action bg-light d-flex align-items-center dropdown-toggle">
+                        <div class="right">
+                            <i class="fa fa-cogs"></i>
+                            <span>Configurações</span>
+                        </div>
+                        <div class="direction-up direction-icon"></div>
+                    </a>
+                    <ul class="collapse list-unstyled submenu" id="configMenu">
+                        <li>
+                            <a href="/settings/publishing_companies">Perfil da Editora</a>
+                        </li>
+
+                        <li>
+                            <a href="/settings/users">Usuários da Editora</a>
+                        </li>
+
+                        <li>
+                            <a href="/settings/book_stamps">Selos (títulos)</a>
+                        </li>
+
+                        <li>
+                            <a href="/settings/book_types">Tipos (títulos)</a>
+                        </li>
+
+                        <li>
+                            <a href="/settings/stock_types">Tipos (estoque)</a>
+                        </li>
+
+                        <li>
+                            <a href="/settings/sale_types">Tipos (vendas)</a>
+                        </li>
+
+                        <li>
+                            <a href="/settings/partner_types">Tipos (parceiros)</a>
+                        </li>
+
+                        <li>
+                            <a href="/settings/statuses">Status (cronograma)</a>
+                        </li>
+
+                        <li>
+                            <a href="/settings/mailing_settings">Notificações (e-mails)</a>
+                        </li>
+
+
+                        <li>
+                            <a href="/users/sign_out">Sair</a>
+                        </li>
+                    </ul>
+                </div>
+                
+            </div>
+            <!-- Fim da sidebar -->
+            <div id="page-content-wrapper">
+                
+
+                <!-- Cabeçalho da página -->
+                <% if params[:controller] != 'dashboards' %>
+                    <div class="page-header">
+                        <% if content_for?(:page_header) %>
+                            <%= yield :page_header %>
+                        <% else %>
+
+                        <div class="page-header-content">
+                        <!-- Titulo da página -->
+                            <div class="page-title">
+                                <h4>
+                                    <% request_path = request.path %>
+                                    <% request_path += "/new" if params[:action] == "create" %>
+                                    <% request_path += "/edit" if params[:action] == "update" %>
+
+
+                                    <span class="text-semibold"><%= t("#{params[:controller]}.actions.#{params[:action].gsub('create','new').gsub('update','edit')}", {object_name: (object.name if object)}.merge(names_of_objects)) %></span>
+                                </h4>
+
+                                <!-- Breadcrumb -> Caminho até a página -->
+                                <ul class="breadcrumb breadcrumb-caret position-right">
+
+                                    <li>
+                                        <%= link_to "/" do %>
+                                            <span><%=t "application.breadcrumb.root" %></span>
+                                        <% end %>
+                                    </li>
+
+                                    <% if request.path != "/" %>
+                                        <% path_ids = 0 %>
+                                        <% before_path = "" %>
+                                        <% request_path = request.path %>
+                                        <% request_path += "/new" if params[:action] == "create" %>
+                                        <% request_path += "/edit" if params[:action] == "update" %>
+                                        <% request_path.split('/').each_with_index do |path, index| %>
+
+                                    <% if index == (request_path.split('/').size-1) %>
+                                        <% if path.present? %>
+                                            <li>
+                                                <% if id?(path) %>
+                                                    <% _id = params.keys.select{|key| key.to_s.scan(/_id$/).present? }[path_ids] %>
+
+                                                    <%= link_to "#", "not-loading": true do %>
+                                                        <% if _id %>
+                                                            <span><%= instance_variable_get("@#{_id.gsub('_id', '')}").name %></span>
+                                                            <% path_ids += 1 %>
+                                                            <% before_path += "#{params[_id]}/" %>
+                                                        <% else %>
+                                                            <%= object.name %>
+                                                        <% end %>
+                                                    <% end %>
+                                                <% else %>
+                                                    <% if namespace_controller?("#{before_path}#{path}") %>
+                                                        <%= link_to "#", "not-loading": true do %>
+                                                            <span><%=t "application.breadcrumb.#{(before_path+path).split('/').map{|x| x.scan(id_regexp).present? ? nil : x }.last}" %></span>
+                                                            <% before_path += "#{path}/" %>
+                                                        <% end %>
+                                                    <% else %>
+                                                        <%= link_to "#", "not-loading": true do %>
+                                                            <span><%=t "application.breadcrumb.#{(before_path+path).split('/').map{|x| x.scan(id_regexp).present? ? nil : x }.last}" %></span>
+                                                            <% before_path += "#{path}/" %>
+                                                        <% end %>
+                                                    <% end %>
+                                                <% end %>
+                                            </li>
+                                        <% end %>
+
+                                        <% else %>
+                                            <% if path.present? %>
+                                                <li>
+                                                    <% if id?(path) %>
+                                                        <% _id = params.keys.select{|key| key.to_s.scan(/_id$/).present? }[path_ids] %>
+
+                                                        <%= link_to "/#{before_path}#{path}" do %>
+                                                            <% if _id %>
+                                                                <span><%= instance_variable_get("@#{_id.gsub('_id', '')}").name %></span>
+                                                                <% path_ids += 1 %>
+                                                                <% before_path += "#{params[_id]}/" %>
+                                                            <% else %>
+                                                                <%= object.name %>
+                                                            <% end %>
+                                                        <% end %>
+                                                    <% else %>
+
+                                                    <% if namespace_controller?("#{before_path}#{path}") %>
+                                                        <%= link_to "#", "not-loading": true do %>
+                                                            <span><%=t "application.breadcrumb.#{(before_path+path).split('/').map{|x| x.scan(id_regexp).present? ? nil : x }.last}" %></span>
+                                                            <% before_path += "#{path}/" %>
+                                                        <% end %>
+
+                                                        <% else %>
+                                                            <%= link_to "/#{before_path}#{path}" do %>
+                                                                <span><%=t "application.breadcrumb.#{(before_path+path).split('/').map{|x| x.scan(id_regexp).present? ? nil : x }.last}" %></span>
+                                                                <% before_path += "#{path}/" %>
+                                                            <% end %>
+                                                        <% end %>
+                                                    <% end %>
+                                                </li>
+                                            <% end %>
+                                        <% end %>
+                                        <% end %>
+                                    <% end %>
+                                </ul>
+                            </div>
+
+                            <!-- Botões de ação, como editar, excluir, etc... -->
+                            <div class="heading-elements">
+
+                                <% available_lists = model.nerdify.lists.select{|list|  @nerdify_list_type ? @nerdify_list_type.to_s == list.options[:type].to_s : list.options[:default] } %>
+
+                                <% available_lists.select{|list| list.options[:if] ? eval(list.options[:if]) : true }.each do |list| %>
+
+                                <% if list.options[:order] || list.options[:types] %>
+                                    <div class="table-options pull-left text-right">
+                                        <%= form_for(params_filters, as: :filters, url: url_for(params.permit!), html: {method: :get, class: "filters"}.merge({submit_on_change: true})) do |f| %>
+                                            <% selected_order = params.permit![:filters][:order] if params.permit!.keys.include?("filters") %>
+                                            <%= f.select(:order, options_for_select(list.options[:order].map{|o| [t("#{translate_path}.filters.order.options.#{o}"), o]}, selected: selected_order)) if list.options[:order] %>
+
+                                            <% params.require(:filters).permit!.each do |key, value| %>
+                                                <%= f.hidden_field key, value: value if key.to_s != 'order' %>
+                                            <% end if params.permit![:filters] %>
+
+                                            <% list.options[:types].each do |type|%>
+                                                <% list_type_params = {} %>
+                                                <% if params.permit![:filters] %>
+                                                    <% list_type_params = params.permit![:filters].merge({list_type: type}) %>
+                                                <% else %>
+                                                    <% list_type_params = {list_type: type} %>
+                                                <% end %>
+
+                                                <%= link_to params.permit!.merge({filters: list_type_params}), class: "#{'active' if type.to_s == list.options[:type].to_s}" do %>
+                                                    <b>
+                                                        <% icon = t("#{translate_path}.filters.types.#{type}.icon") %>
+                                                        <% if icon.class == String %>
+                                                            <i class="<%= icon %>"></i>
+                                                        <% end %>
+                                                    </b>
+                                                    <%=t("#{translate_path}.filters.types.#{type}.name").html_safe %>
+                                                <% end %>
+                                            <% end if list.options[:types] %>
+                                        <% end %>
+                                    </div>
+                                <% end if params[:action] == 'index'  %>
+                            <% end %>
+
+                            
+                                    <% if content_for?(:buttons) %>
+                                        <%= yield :buttons %>
+                                    <% else %>
+                                        <% header_actions.each do |action| %>
+                                            <%= render "nerdify/components/action", action: action %>
+                                        <% end %>
+                                <% end %>
+                            </div>
+                        </div>
+                        <% end %>
+                    </div>
+                <% end %>
+                <!-- Fim do cabeçalho da página -->
+                
+                <!-- Container do conteúdo da página -->
+                <div class="page-container" style="min-height:196px">
+
+                    <% if params[:controller] == 'stocks' || params[:controller] == 'stock_transactions' %>
+                        <%= render '/shared/stock_indicators' %>
+                    <% end %>
+
+
+                    <% if params[:controller] == 'sales' %>
+                        <%= render '/shared/sales' %>
+                    <% end %>
+
+                    <% if params[:controller] == 'payments' || params[:controller] == 'balance/authors' %>
+                        <%= render '/shared/payments' %>
+                    <% end %>
+
+                 <!-- Mensagem de sucesso -->
+						<% if flash[:success].present? %>
+							<div class="alert alert-success">
+								<%= flash[:success] %>
+
+								<button type="button" class="close" data-dismiss="alert" aria-label="Close">
+								  <span aria-hidden="true">&times;</span>
+								</button>
+							</div>
+						<% end %>
+
+						<!-- Mensagem de sucesso -->
+						<% if params[:filters] && params[:filters].select{|key,value| key != 'list_type'}.values.select{|v| v.present? }.present?  %>
+							<div class="alert alert-info">
+								<%= t("#{translate_path}.alerts.filters") %>
+
+								<%= link_to request.path, class: "close" do %>
+								  <span aria-hidden="true">&times;</span>
+									<span class="text-size-small"><%= t("application.cancel_filters") %></span>
+								<% end %>
+							</div>
+						<% end %>
+
+						<!-- Mensagem de erro -->
+						<% if local_assigns[:object] && object.respond_to?(:errors) && object.errors.full_messages.present? %>
+							<div class="alert alert-danger">
+								<%= t("#{translate_path}.alerts.not_create") %>
+
+                <% object.errors[:base].each do |error| %>
+                  </br> - <%= error %>
+                <% end %>
+
+								<button type="button" class="close" data-dismiss="alert" aria-label="Close">
+								  <span aria-hidden="true">&times;</span>
+								</button>
+							</div>
+						<% end %>
+
+                    <!-- Conteúdo da página -->
+                    <div class="page-content">
+                        <div class="content-wrapper">
+                            <div class="content">
+
+                                <% if params[:controller] == 'authors' && !current_user.permit_create_authors? %>
+                                    <div class="alert alert-info">
+                                        Você chegou ao limite de autores permitidos pelo seu plano. Para adicionar novos autores, migre para um plano superior.
+                                    </div>
+                                <% end %>
+
+                                <% if params[:controller] == 'partners' && !current_user.permit_create_partners? %>
+                                    <div class="alert alert-info">
+                                        Você chegou ao limite de parceiros permitidos pelo seu plano. Para adicionar novos parceiros, migre para um plano superior.
+                                    </div>
+                                <% end %>
+
+                                <% if params[:controller] == 'books' && !current_user.permit_create_books? %>
+                                    <div class="alert alert-info">
+                                        Você chegou ao limite de títulos permitidos pelo seu plano. Para adicionar novos títulos, migre para um plano superior.
+                                    </div>
+                                <% end %>
+
+
+                                <%= yield %>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Fim do conteúdo da página -->
+                    
+                </div>
+                <!-- Fim do container conteúdo da página -->
+            </div>
+        </div>
+         <!-- Carregando página -->
+			<div class="page-loading">
+				<div class="bg"></div>
+				<div class="loading-spinner">
+					<i class="icon-spinner2 spinner"></i>
+					<span><%= t("application.loading") %></span>
+				</div>
+			</div>
+
+			<div id="nerdify-modal" class="modal fade" tabindex="-1" role="dialog">
+			  <div class="modal-dialog modal-lg" role="document">
+			    <div class="modal-content">
+			      <div class="modal-header">
+			        <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span aria-hidden="true">&times;</span></button>
+			        <h4 class="modal-title"></h4>
+			      </div>
+			      <div class="modal-body">
+			      </div>
+			      <div class="modal-footer">
+			      </div>
+			    </div><!-- /.modal-content -->
+			  </div><!-- /.modal-dialog -->
+			</div><!-- /.modal -->
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    </body>
 </html>
+

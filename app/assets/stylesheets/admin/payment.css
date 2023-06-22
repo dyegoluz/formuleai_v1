@@ -1,0 +1,224 @@
+
+.payment {
+    background-color: #ffffff;
+    height: 100vh;
+    width: 100%;
+    background-image: url(../img/bg-login-425.png);
+    background-position: bottom;
+    background-repeat: no-repeat;
+    background-size: contain;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.payment .payment-space {
+    height: 100vh;
+}
+
+.payment .logo {
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.payment .logo img {
+    height: 60px;
+}
+
+.payment input {
+    border: 1px solid var(--medium);
+    border-radius: 8px;
+    width: 100%;
+}
+
+.payment .payment-form {
+    width: 300px;
+}
+
+.payment .payment-form h5 {
+    text-align: center;
+}
+
+.payment button {
+    width: 140px;
+    border-radius: 11px;
+    text-transform: initial;
+    font-size: 16px;
+    width: 100%;
+}
+
+.payment .page-content {
+    display: block;
+    margin-top: 55px;
+}
+
+.payment .content-group {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--info);
+}
+
+.payment .has-feedback-left .form-control {
+    padding-left: 10px;
+    margin-bottom: 0;
+    height: 45px;
+    background-color: var(--light);
+}
+
+.payment .has-feedback-left .form-control:focus {
+    border: 1px solid var(--medium) !important;
+}
+
+.payment .form-group {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px;
+}
+
+.payment .form-group button {
+    margin-top: 0px;
+}
+
+.check input {
+    width: auto;
+    margin-top: 0px;
+}
+
+.check span {
+    color: var(--primary);
+}
+
+.recover-password span {
+    color: var(--primary);
+}
+
+.payment .step {
+    color: var(--primary);
+    text-align: center;
+    margin-top: 20px;
+
+}
+
+.checkbox-field {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div.checkbox-field {
+    margin-top: 0px;
+}
+
+div.checkbox-field input {
+    width: 14px;
+    margin-top: 0;
+}
+
+div.checkbox-field label {
+    margin-bottom: 0px;
+    margin-left: 5px;
+    color: var(--primary);
+}
+
+.term p {
+    font-size: 10px;
+    line-height: 1.3;
+    color: var(--medium);
+}
+
+.term p b {
+    color: var(--info);
+}
+
+@media (min-width: 768px) {
+
+    .payment {
+        background-image: url(../img/bg-payment-768.png);
+        background-position: right;
+    }
+
+    .payment .container {
+        margin-left: 20px;
+    }
+
+    .payment .logo {
+        text-align: left;
+        margin-left: 35px;
+    }
+
+    .payment .page-content {
+        display: block;
+        margin-top: 40px;
+        margin-left: 35px;
+    }
+
+    .payment .step {
+        text-align: left;
+    }
+
+    .payment .login-form h5 {
+        text-align: left;
+    }
+
+    .payment {
+        align-items: flex-start;
+    }
+}
+
+@media (min-width: 996px) {
+    .payment .container {
+        margin-left: auto;
+    }
+
+    .payment .page-content {
+        display: block;
+        margin-top: 60px;
+    }
+}
+
+@media (min-width: 1024px) {
+    .payment {
+        background-image: url(../img/bg-payment.png);
+    }
+
+    .payment .container {
+        margin-left: 50px;
+    }
+
+    .payment .payment-form {
+        width: 400px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .payment .container {
+        margin-left: 345px;
+    }
+
+    .payment {
+        align-items: center;
+    }
+
+    .payment .logo {
+        margin-left: 0px;
+    }
+
+    .payment .page-content {
+        margin-left: 0px;
+    }
+}
+
+@media (min-width: 1440px) {
+    .payment .logo {
+        margin-left: 0px;
+        margin-right: 120px;
+    }
+
+    .payment .page-content {
+        margin-right: 120px;
+        margin-left: 0px;
+    }
+}

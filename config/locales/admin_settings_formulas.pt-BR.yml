@@ -1,0 +1,128 @@
+---
+pt-BR:
+  admin/settings/formulas:
+    title: Fórmulas
+    white_screen:
+      title: Não encontramos Fórmulas.
+      help: Para adicionar uma nova Fórmula, clique no botão "Nova Fórmula" no canto
+        superior direito da tela. Se o botão não estiver disponível, verifique se
+        você tem permissão para registrar a Fórmula com o administrador do sistema.
+      icon: info
+    actions:
+      index: Fórmulas
+      show: "%{object_name}"
+      new: Nova fórmula
+      edit: Editar fórmula
+      destroy: Excluir fórmula
+    buttons:
+      new:
+        icon: fas fa-plus
+        name: Nova fórmula
+      create:
+        icon: fas fa-save
+        name: Salvar fórmula
+      edit:
+        icon: fas fa-edit
+        name: Editar
+      update:
+        icon: fas fa-save
+        name: Salvar fórmula
+      cancel:
+        icon: fas fa-ban
+        name: Cancelar
+      destroy:
+        icon: fas fa-trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir esta fórmula? Este processo é irreversível.
+          Para confirmar clique em "OK".
+      filter:
+        icon: fas fa-filter
+        name: Buscar
+      show:
+        icon: fas fa-info
+        name: Mostrar
+    alerts:
+      create: A fórmula foi salva com sucesso
+      not_create: Não foi possível salvar a Fórmula
+      update: A fórmula foi salva com sucesso
+      not_update: Não foi possível salvar a Fórmula
+      destroy: Fórmula deletada
+      filters: Resultados da sua busca por Fórmulas
+    list:
+      options: Opções
+      name: Nome da fórmula
+      how_to_use: Modo de uso
+    fieldsets:
+      formula: Fórmula
+      diagnostic_composition: Anamnese
+      formula_composition: Composição da formula
+    fields:
+      manipulated?:
+        label: Manipulado?
+        placeholder: Sim, é manipulado
+        options:
+          'true': Sim
+          'false': Não
+      name:
+        label: Nome
+        placeholder: Digite o nome
+      how_to_use:
+        label: Modo de uso
+        placeholder: Digite o modo de uso
+    filters:
+      search:
+        placeholder: Pesquisar Fórmulas
+    embeds:
+      diagnostic_compositions:
+        list:
+          question_name: Pergunta
+          answers_names: Respostas
+        fieldsets:
+          composition: Anamnese
+        fields:
+          question_id:
+            label: Pergunta
+            placeholder: Selecione a pergunta
+          answer_ids:
+            label: Respostas possíveis
+            placeholder: Selecione as respostas
+        add:
+          icon: fas fa-plus
+          name: Adicionar
+        remove:
+          icon: fas fa-times
+          name: Remover
+      formula_compositions:
+        list:
+          medication_name: Medicamento
+          min: Dosagem Minima
+          max: Dosagem Máxima
+          quantity: Dosagem Usual
+          unity: Unidade
+        fieldsets:
+          composition: Composição
+        fields:
+          medication_name:
+            label: Medicamento
+            placeholder: Digite o Medicamento
+          min:
+            label: Dosagem Minima
+            placeholder: Dosagem Minima
+          max:
+            label: Dosagem Máxima
+            placeholder: Dosagem Máxima
+          quantity:
+            label: Dosagem recomendada
+            placeholder: Dosagem recomendada
+          unity:
+            label: Unidade
+            placeholder: Digite a unidade
+        add:
+          icon: fas fa-plus
+          name: Adicionar
+        remove:
+          icon: fas fa-times
+          name: Remover
+  application:
+    breadcrumb:
+      formulas: Fórmulas

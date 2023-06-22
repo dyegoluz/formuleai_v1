@@ -1,0 +1,209 @@
+---
+pt-BR:
+  admin/accounts:
+    title: Contas
+    white_screen:
+      title: Não encontramos contas.
+      help: Para adicionar uma nova conta, clique no botão "Nova conta" no canto superior
+        direito da tela. Se o botão não estiver disponível, verifique se você tem
+        permissão para registrar a conta com o administrador do sistema.
+      icon: info
+    actions:
+      index: Contas
+      show: "%{object_name}"
+      new: Nova conta
+      edit: Editar conta
+      destroy: Excluir conta
+    buttons:
+      new:
+        icon: fas fa-plus
+        name: Nova conta
+      create:
+        icon: fas fa-save
+        name: Salvar conta
+      edit:
+        icon: fas fa-edit
+        name: Editar
+      update:
+        icon: fas fa-save
+        name: Salvar conta
+      cancel:
+        icon: fas fa-ban
+        name: Cancelar
+      destroy:
+        icon: fas fa-trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir esta conta? Este processo é irreversível.
+          Para confirmar clique em "OK".
+      filter:
+        icon: fas fa-filter
+        name: Buscar
+      show:
+        icon: fas fa-info
+        name: Mostrar
+    alerts:
+      create: A conta foi salva com sucesso
+      not_create: Não foi possível salvar a conta
+      update: A conta foi salva com sucesso
+      not_update: Não foi possível salvar a conta
+      destroy: Conta deletada
+      filters: Resultados da sua pesquisa por Contas
+    list:
+      options: Opções
+      name: Nome
+      plan: Plano
+      cpf_or_cnpj: CPF/CNPJ
+      email: E-mail
+      phone: Telefone
+      actived?: Status
+    fieldsets:
+      account: Conta
+      address: Endereço
+      users: Usuários
+    fields:
+      name:
+        label: Nome
+        placeholder: Digite o nome
+      cpf_or_cnpj:
+        label: CPF/CNPJ
+        placeholder: Digite o CPF/CNPJ
+      phone:
+        label: Telefone
+        placeholder: Digite o telefone
+      email:
+        label: E-mail
+        placeholder: Digite o e-mail
+      plan_id:
+        label: Plano
+        placeholder: Selecione o plano
+      description:
+        label: Descrição
+        placeholder: Digite a descrição
+      actived?:
+        label: Status
+        placeholder: Conta ativa
+        prompt: Conta ativa
+        options:
+          'true': Conta Ativa
+          'false': Conta Desativada
+      brand:
+        label: Foto
+        placeholder: Selecione a imagem
+      zip_code:
+        label: CEP
+        placeholder: Digite o CEP
+      street:
+        label: Rua
+        placeholder: Digite a Rua
+      street_number:
+        label: Número
+        placeholder: Digite o número
+      state:
+        label: Estado
+        placeholder: Selecione o estado
+        prompt: Selecione o estado
+        options:
+          AC: E
+          AL: al
+          AP: Ap
+          AM: Sou
+          BA: Não
+          CE: Esse
+          ES: É
+          GO: Ir
+          MA: E
+          MT: Monte
+          MS: EM
+          MG: mg
+          PA: Bem
+          PB: Pb
+          PR: Pr
+          PE: Sobre
+          PI: pi
+          RJ: RJ
+          RN: Rn
+          RS: Rs
+          RO: Ro
+          RR: Rr
+          SC: sc
+          SP: SP
+          SE: Se
+          TO: Para
+          DF: Df
+      city:
+        label: Cidade
+        placeholder: Digite a cidade
+      neighborhood:
+        label: Bairro
+        placeholder: Digite o bairro
+      complement:
+        label: Complemento
+        placeholder: Digite o Complemento
+      add_user:
+        label: Adicionar usuário
+        placeholder: Adicionar usuário
+    filters:
+      search:
+        placeholder: Pesquisar Contas
+      plan_id:
+        label: Plano
+        placeholder: Selecione o plano
+    embeds:
+      users:
+        list:
+          name: Nome
+          profile_name: Perfil
+          profession_name: Profissão
+          admin: Admin?
+          invitation_sent_at_info: Convite enviado em
+          invitation_accepted_at_info: Convite aceito em
+          options: Opções
+        fieldsets:
+          user: Usuários
+          profile_settings: Configurações de perfil
+        fields:
+          image:
+            label: Imagem
+            placeholder: Selecione a imagem
+          name:
+            label: Nome
+            placeholder: Digite o nome
+          email:
+            label: E-mail
+            placeholder: Digite o e-mail
+          phone:
+            label: Telefone
+            placeholder: Digite o telefone
+          cpf:
+            label: CPF
+            placeholder: Digite o CPF
+          rg:
+            label: RG
+            placeholder: Digite o RG
+          profile:
+            label: Perfil
+            placeholder: Selecione o perfil
+            prompt: Selecione o perfil
+            options:
+              medical: Profissional da Área Médica
+              secretary: Secretário(a)
+              financial: Financeiro(a)
+          profession_id:
+            label: Profissão
+            placeholder: Selecione a Profissão
+          admin?:
+            label: Permissão de admin
+            placeholder: Admin da conta
+            prompt: Admin da conta
+            options:
+              'true': Sim
+              'false': Não
+        add:
+          icon: fas fa-plus
+          name: Adicionar usuário
+        remove:
+          icon: fas fa-times
+          name: Remover
+  application:
+    breadcrumb:
+      accounts: Contas

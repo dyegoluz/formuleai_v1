@@ -1,0 +1,146 @@
+---
+pt-BR:
+  admin/services/prescriptions:
+    title: Prescrições
+    white_screen:
+      title: Não encontramos Prescrições.
+      help: Para adicionar uma nova Fórmula, clique no botão "Nova Prescrição" no canto
+        superior direito da tela. Se o botão não estiver disponível, verifique se
+        você tem permissão para registrar a Fórmula com o administrador do sistema.
+      icon: info
+    actions:
+      index: Prescrições
+      show: "%{object_name}"
+      new: Nova Prescrição
+      edit: Atualizar resultado
+      destroy: Excluir Prescrição
+    buttons:
+      prescribe:
+        icon: 'fas fa-plus'
+        name: Prescrever
+      new:
+        icon: fas fa-plus
+        name: Nova Prescrição
+      create:
+        icon: fas fa-save
+        name: Salvar Prescrição
+      edit:
+        icon: fas fa-edit
+        name: Atualizar Resultado
+      update:
+        icon: fas fa-save
+        name: Salvar Prescrição
+      cancel:
+        icon: fas fa-ban
+        name: Cancelar
+      destroy:
+        icon: fas fa-trash
+        name: Excluir
+        confirm: Tem certeza de que deseja excluir esta Prescrição? Este processo é irreversível.
+          Para confirmar clique em "OK".
+      filter:
+        icon: fas fa-filter
+        name: Buscar
+      show:
+        icon: fas fa-info
+        name: Mostrar
+    alerts:
+      create: A Prescrição foi salva com sucesso
+      not_create: Não foi possível salvar a Prescrição
+      update: A Prescrição foi salva com sucesso
+      not_update: Não foi possível salvar a Prescrição
+      destroy: Prescrição deletada
+      filters: Resultados da sua busca por Prescrição
+    list:
+      options: Opções
+      name: Nome da fórmula
+      how_to_use: Modo de uso
+    fieldsets:
+      formula: Fórmula
+      diagnostic_composition: Anamnese
+      formula_composition: Composição da formula
+      update_info: Resultado
+    fields:
+      status:
+        label: Status
+        placeholder: Status
+        options:
+          success: Bem sucedido
+          partial_success: Parcialmente bem sucedido
+          fail: Não apresentou bons resultados
+          pending: Aguardando retorno
+      percentage:
+        label: Percentual de sucesso
+        placeholder: Percentual de sucesso
+      obs:
+        label: Observações
+        placeholder: Observações
+      manipulated?:
+        label: Manipulado?
+        placeholder: Sim, é manipulado
+        options:
+          'true': Sim
+          'false': Não
+      name:
+        label: Nome
+        placeholder: Digite o nome
+      how_to_use:
+        label: Modo de uso
+        placeholder: Digite o modo de uso
+    filters:
+      search:
+        placeholder: Pesquisar Fórmulas
+    embeds:
+      diagnostic_compositions:
+        list:
+          question_name: Pergunta
+          answers_names: Respostas
+        fieldsets:
+          composition: Anamnese
+        fields:
+          question_id:
+            label: Pergunta
+            placeholder: Selecione a pergunta
+          answer_ids:
+            label: Respostas possíveis
+            placeholder: Selecione as respostas
+        add:
+          icon: fas fa-plus
+          name: Adicionar
+        remove:
+          icon: fas fa-times
+          name: Remover
+      formula_compositions:
+        list:
+          medication_name: Medicamento
+          min: Dosagem Minima
+          max: Dosagem Máxima
+          quantity: Dosagem recomendada
+          unity: Unidade
+        fieldsets:
+          composition: Composição
+        fields:
+          medication_name:
+            label: Medicamento
+            placeholder: Digite o Medicamento
+          min:
+            label: Dosagem Minima
+            placeholder: Dosagem Minima
+          max:
+            label: Dosagem Máxima
+            placeholder: Dosagem Máxima
+          quantity:
+            label: Dose Recomendada
+            placeholder: Dose Recomendada
+          unity:
+            label: Unidade
+            placeholder: Digite a unidade
+        add:
+          icon: fas fa-plus
+          name: Adicionar
+        remove:
+          icon: fas fa-times
+          name: Remover
+  application:
+    breadcrumb:
+      formulas: Fórmulas

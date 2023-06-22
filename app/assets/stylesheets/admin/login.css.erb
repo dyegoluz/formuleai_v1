@@ -1,0 +1,241 @@
+
+.login {
+    background-color: #ffffff;
+    height: 100vh;
+    width: 100%;
+    background-image: url(<%= asset_path 'bg-login.svg' %>) !important;
+    background-position: bottom;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container .page-container .login-form {
+    width: auto;
+}
+
+.login .login-space {
+    height: 100vh;
+}
+
+.login .logo {
+    height: auto;
+    width: auto;
+}
+
+.login .logo img {
+    height: 50px;
+    width: auto;
+    margin-bottom: 50px;
+}
+
+.login input {
+    border: 1px solid var(--medium);
+    border-radius: 4px;
+    width: 100%;
+}
+
+.login .login-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login .login-form h5 {
+    text-align: center;
+    font-size: 26px !important;
+    font-weight: 400;
+    margin: 0px;
+}
+
+.login button {
+    width: 140px;
+    border-radius: 11px;
+    text-transform: initial;
+    font-size: 16px;
+}
+
+.login button:last-child {
+    background-color: var(--light) !important;
+    border: 1.5px solid var(--primary) !important;
+    color: var(--primary) !important;
+}
+
+.login .content-group {
+    font-size: 24px;
+    font-weight: 600;
+    color: var(--primary);
+}
+
+.login .has-feedback-left .form-control {
+    padding-left: 10px;
+    margin-bottom: 0;
+    height: 45px;
+    background-color: var(--light);
+    border: 1px solid #CED4DA;
+}
+
+.login-form p {
+    font-size: 16px;
+    color: var(--info);
+    font-weight: 300;
+    margin-bottom: 0px;
+}
+
+.login-form .field input {
+    padding-left: 10px;
+    margin-bottom: 0;
+    height: 47px;
+    background-color: var(--light);
+    font-size: 16px;
+    width: 353px;
+}
+
+.login-form .field input::placeholder {
+    font-size: 16px;
+    color: var(--info);
+    font-weight: 300;
+}
+
+.login-form .field:first-child {
+    margin-top: 0px;
+}
+
+
+.login-form .field {
+    margin-top: 33px;
+}
+
+.login-form .field label {
+    font-size: 15px;
+}
+
+.login-form .actions {
+    margin-top: 33px;
+}
+
+.login-form .actions input {
+    background-color: var(--primary) !important;
+    color: var(--light) !important;
+    border-radius: 4px !important;
+    font-size: 20px !important;
+    font-weight: 300;
+    height: 47px !important;
+    text-transform: initial !important;
+    width: 353px;
+    transition: .3s;
+}
+
+.login-form .actions input:hover {
+    background-color: var(--info) !important;
+
+}
+
+.login-form .form-group {
+    margin-top: 25px;
+}
+
+.login .has-feedback-left .form-control:focus {
+    border: 1px solid var(--primary) !important;
+}
+
+.login .form-group {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.login .form-group button {
+    margin-top: 0px;
+}
+
+.check input {
+    width: auto;
+    margin-top: 0px;
+}
+
+.check span {
+    color: var(--primary);
+}
+
+.recover-password span {
+    color: var(--primary);
+    font-size: 14px;
+}
+
+.login .step {
+    color: var(--primary);
+    text-align: center;
+    margin-top: 20px;
+}
+
+.checkbox-field {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+div.checkbox-field {
+    margin-top: 0px;
+}
+
+div.checkbox-field input {
+    width: 14px;
+    margin-top: 0;
+}
+
+div.checkbox-field label {
+    margin-bottom: 0px;
+    margin-left: 5px;
+    color: var(--primary);
+}
+
+.login .recover-password {
+    margin-top: 34px;
+    text-align: center;
+}
+
+.login .recover-password a {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+@media (min-width: 768px) {
+    .login .container {
+        margin-left: 20px;
+    }
+
+    .login .step {
+        text-align: left;
+    }
+
+    .login {
+        align-items: flex-start;
+    }
+}
+
+@media (min-width: 996px) {
+    .login .container {
+        margin-left: auto;
+    }
+}
+
+@media (min-width: 1024px) {
+    .login .container {
+        margin-left: 50px;
+    }
+}
+
+@media (min-width: 1200px) {
+    .login .container {
+        margin-left: 345px;
+    }
+
+    .login {
+        align-items: center;
+    }
+}
