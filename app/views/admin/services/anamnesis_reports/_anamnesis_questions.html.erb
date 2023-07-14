@@ -23,11 +23,12 @@
                 <% end %>
                 </ul>
             </p>
-        <% when 'radio'%>
+        <% when 'boolean'%>
             <p>
                 <b><%= question.name %></b><br/>
                 <%= value.to_s == 'true' ? 'Sim' : 'Não' %>
             </p>
+            
         <%  else %>
             <p>
                 <b><%= question.name %></b><br/>

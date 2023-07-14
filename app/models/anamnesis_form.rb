@@ -21,7 +21,7 @@ class AnamnesisForm
     partial :add_question
   end
 
-  list type: :table, thead: true, panel: true, paginate: true, paginate_per: 20, actions: "dropdown", default: true do
+  list type: :table, clickable_item: true, thead: true, panel: true, paginate: true, paginate_per: 20, actions: "dropdown", default: true do
     add :name
     #add :description
     add :questions_count

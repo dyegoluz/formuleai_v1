@@ -9,7 +9,6 @@
                 id="anamnesis_report_questions_<%= question.id %>">
 
                 <% question.answers.each do |answer|%>
-                    <option value="">Selecione a resposta</option>
                     <option value="<%= answer.id %>"><%= answer.name %></option>
                 <% end %>
             </select>
@@ -24,7 +23,6 @@
                 id="anamnesis_report_questions_<%= question.id %>">
 
                 <% question.answers.each do |answer|%>
-                    <option value="">Selecione a resposta</option>
                     <option value="<%= answer.id %>"><%= answer.name %></option>
                 <% end %>
             </select>
@@ -54,8 +52,6 @@
                 placeholder="<%= question.name %>"
                 name="anamnesis_report[questions][<%= question.id %>]"
                 id="anamnesis_report_questions_<%= question.id %>">
-
-                <option value="">Selecione a resposta</option>
                 <option value="true">Sim</option>
                 <option value="false">Não</option>
             </select>

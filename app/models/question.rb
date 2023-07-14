@@ -33,18 +33,20 @@ class Question
     before_save :set_answers
     def set_answers
         a_ids = []
-        self.answer_names.delete("")
-        self.answer_names.delete(nil)
-        self.answer_names.each do |a| 
-            if a.present?
-                begin
-                    a_ids << Answer.where(name:  a).first.id
-                rescue
-                    a_ids << Answer.create(name: a).id
+        if self.answer_names.present?
+            self.answer_names.delete("")
+            self.answer_names.delete(nil)
+            self.answer_names.each do |a| 
+                if a.present?
+                    begin
+                        a_ids << Answer.where(name:  a).first.id
+                    rescue
+                        a_ids << Answer.create(name: a).id
+                    end
                 end
-            end
-        end        
-        self.answer_ids = a_ids
+            end        
+            self.answer_ids = a_ids
+        end
     end
 
     #after_save :normalize_tags

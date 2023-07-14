@@ -24,6 +24,8 @@ class MedicalRecord
       #add :created_at_locale
   end
 
+  default_scope ->(){ order(created_at: :desc) }
+
   after_create :update_service
   def update_service
     self.service.return_medical_records << self

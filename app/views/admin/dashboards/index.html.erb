@@ -21,7 +21,7 @@
             <h4 class="text-primary mb-3">Indicadores de Performance</h4>
             <div class="d-flex flex-wrap justify-content-center align-items-center">
                 <div class="flex-fill indicator justify-content-center align-items-center text-center">
-                    <h3 class="text-primary"><%= Prescription.count %></h3>
+                    <h3 class="text-primary"><%= Prescription.all.group_by{|p| p.service_id}.keys.uniq.count %></h3>
                     <p class="text-info">Prescrições</p>
                 </div>  
                 <div class="flex-fill indicator justify-content-center align-items-center text-center">

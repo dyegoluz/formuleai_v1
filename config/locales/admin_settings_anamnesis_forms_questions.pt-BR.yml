@@ -70,6 +70,9 @@ pt-BR:
       name:
         label: Pergunta
         placeholder: Digite a pergunta
+      answer_names:
+        label: Opções de resposta
+        placeholder: Digite as opções
       description:
         label: Descrição complementar
         placeholder: Digite a descrição

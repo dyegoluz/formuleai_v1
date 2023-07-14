@@ -15,7 +15,7 @@ class Manager
     field :email, presence: true, uniqueness: true
   end
 
-  list type: :table, thead: true, panel: true, actions: "dropdown", default: true do
+  list type: :table, clickable_item: true, thead: true, panel: true, actions: "dropdown", default: true do
     add :name
     add :invitation_sent_at_info
     add :invitation_accepted_at_info

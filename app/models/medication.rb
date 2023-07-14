@@ -11,7 +11,7 @@ class Medication
         field :name
     end
 
-    list type: :table, thead: true, panel: true, actions: "dropdown", default: true do
+    list type: :table,clickable_item: true, thead: true, panel: true, actions: "dropdown", default: true do
         add :name
     end
 

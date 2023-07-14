@@ -26,7 +26,7 @@ class Formula
     embed :formula_compositions, show: :list, add: true, remove: true, allow_destroy: true, remove_size: :tiny , remove_class: 'text-danger mt-0 mb-5'
   end
 
-  list type: :table, panel: true, thead: true, default: true, paginate: true, paginate_per: 20, actions: "dropdown" do
+  list type: :table, panel: true,clickable_item: true, thead: true, default: true, paginate: true, paginate_per: 20, actions: "dropdown" do
     add :name
     add :how_to_use
   end

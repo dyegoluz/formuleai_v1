@@ -40,7 +40,7 @@ class Account
     partial :add_user
   end
   
-  list type: :table, thead: true, panel: true, actions: "dropdown", paginate: true, paginate_per: 20, default: true do
+  list type: :table, thead: true, clickable_item: true, panel: true, actions: "dropdown", paginate: true, paginate_per: 20, default: true do
     add :name
     add :plan
     add :cpf_or_cnpj

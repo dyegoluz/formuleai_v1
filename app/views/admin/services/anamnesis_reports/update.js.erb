@@ -1,0 +1,24 @@
+
+<% if object.valid? %>
+  window.location.href = window.location+"#tab-anamnesis";
+  
+  
+  <% if params[:modal] %>
+      $('#nerdify-modal').modal("hide");
+  <% end %>
+      
+  if ($('.list-calendar').length){
+    $('.list-calendar').fullCalendar("refetchEvents");
+  }
+  
+<% else %>
+
+  <% if params[:modal] %>
+    $('#nerdify-modal .modal-body').html('<%= escape_javascript(render "/nerdify/components/form", object: object, fieldsets: object.nerdify.fieldsets) %>');
+  <% else %>
+    $('.content').html('<%= escape_javascript(render "/nerdify/components/form", object: object, fieldsets: object.nerdify.fieldsets) %>');
+  <% end %> 
+
+<% end %>
+
+pageLoad();

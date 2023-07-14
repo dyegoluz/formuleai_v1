@@ -74,7 +74,7 @@ class Service
       field :type, type: :select, inclusion: %w(service return), default: 'service', presence: true, size: :small
 
       field :date, presence: true, size: :small
-      field :hours, type: :select, inclusion: @@hours, presence: true, translate: false, size: :small
+      field :hours, type: :text, mask: "{{99}}:{{99}}", presence: true, translate: false, size: :small
       field :price, type: :money, size: :small
 
       field :status, type: :select, inclusion: %w(schedule done canceled), default: 'schedule'
@@ -90,7 +90,7 @@ class Service
       field :patient, type: :select, collection: "Patient", show: :full_name, label: :full_name, presence: true, size: :small
 
       field :date, presence: true, size: :small
-      field :hours, type: :select, inclusion: @@hours, presence: true, translate: false, size: :small
+      field :hours, type: :text, mask: "{{99}}:{{99}}", presence: true, translate: false, size: :small
       field :price, type: :money, size: :small
 
       field :status, type: :select, inclusion: %w(schedule done canceled), default: 'schedule'
