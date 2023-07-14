@@ -16,15 +16,15 @@
 
 
 $(window).on("pageshow", function(e){
-  let anchor = window.location.hash.substr(1);
+  var anchor = window.location.hash.substr(1);
   console.log(anchor);
   if (anchor && anchor.length){
     $('[href="#'+anchor+'"]').click();
   }
 
   $('[data-date]').on("click", function(e){
-    let date = $(this).data("date");
-    let button = $('[href="/admin/services/new?from=index&modal=true"]');
+    var date = $(this).data("date");
+    var button = $('[href="/admin/services/new?from=index&modal=true"]');
     button.attr("href", "/admin/services/new?service[date]='"+date+"'&from=index&modal=true");
     button[0].click();
     button.attr("href", "/admin/services/new?from=index&modal=true");
