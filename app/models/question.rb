@@ -41,7 +41,7 @@ class Question
                     begin
                         a_ids << Answer.where(name:  a).first.id
                     rescue
-                        a_ids << Answer.create(name: a).id
+                        a_ids << Answer.create(name: a, question_id: self.id).id
                     end
                 end
             end        
